@@ -11,8 +11,10 @@ This is the corporate brand & ecosystem information website — it is **not** an
 ## Stack
 
 - Static HTML + CSS + vanilla JS (no build step)
-- Inter (Google Fonts), inline SVG logo set, canvas-based hero ecosystem animation
-- Mobile-first responsive design
+- Fraunces (serif headlines) + Manrope (body) via Google Fonts
+- **Ember & Wick dark design system**: warm near-black `#0F0C08`, candlelit cream `#ECE3D5`, flame amber `#F2A036`, candlelight cursor glow, flicker effect, lucide-style line icons
+- Canvas-based hero ecosystem animation (connected amber nodes)
+- Mobile-first responsive design, independent mobile drawer
 - SEO: semantic HTML, Open Graph + Twitter card metadata, JSON-LD Organization, sitemap.xml, robots.txt
 
 ## Structure
@@ -20,13 +22,13 @@ This is the corporate brand & ecosystem information website — it is **not** an
 ```
 index.html          # full single-page site
 static/
-  style.css         # design system (navy/blue/cyan palette)
-  app.js            # nav drawer, hero canvas, scroll reveal, form
+  style.css         # design system (Ember & Wick dark: amber/cream/near-black)
+  app.js            # nav drawer, hero canvas, candlelight glow, scroll reveal, form
 assets/
-  bellpoint-mark.svg / -dark.svg      # logo mark (light / dark)
-  bellpoint-logo.svg / -dark.svg      # horizontal logo (light / dark)
-  bellpoint-icon.svg                  # favicon / app icon
-  bellpoint-og.jpg                    # 1200×630 social preview image
+  bellpoint-mark.svg / -dark.svg      # logo mark (amber, light / dark)
+  bellpoint-logo.svg / -dark.svg      # horizontal logo (amber, light / dark)
+  bellpoint-icon.svg                  # favicon / app icon (amber on dark)
+  bellpoint-og.jpg                    # 1200×630 social preview image (dark theme)
 robots.txt
 sitemap.xml
 ```

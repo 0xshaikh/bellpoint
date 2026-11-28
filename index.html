@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow">
 <link rel="icon" href="assets/bellpoint-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/bellpoint-icon.svg">
-<meta name="theme-color" content="#101B35">
+<meta name="theme-color" content="#0F0C08">
 <link rel="canonical" href="https://0xshaikh.github.io/bellpoint/">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -41,16 +41,16 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 
-<!-- ===== Navbar ===== -->
+<!-- ===== Navbar (80px, transparent over hero -> blurred bg after scroll) ===== -->
 <header class="nav" id="top">
   <div class="nav-inner container">
     <a href="#top" class="nav-brand" aria-label="BellPoint home">
-      <img src="assets/bellpoint-mark.svg" alt="BellPoint logo" width="34" height="34">
+      <img src="assets/bellpoint-mark.svg" alt="BellPoint logo" width="32" height="32" class="flame-flicker">
       <span class="nav-word">Bell<span class="bp">Point</span></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
@@ -85,38 +85,37 @@
 </div>
 
 <main>
-<!-- ===== Hero ===== -->
+<!-- ===== Hero (full viewport, centered, connected-nodes behind) ===== -->
 <section class="hero" id="hero">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <span class="eyebrow hero-status">BUILDING THE FUTURE OF CONNECTED COMMERCE</span>
-      <h1>Everything Connected.<br><span class="grad">One Ecosystem.</span></h1>
-      <p class="hero-sub">BellPoint is building a smarter digital ecosystem that brings customers, restaurants, hospitality businesses and suppliers together — simplifying everyday operations, commerce and experiences.</p>
-      <div class="hero-cta">
-        <a href="#ecosystem" class="btn btn-primary">Explore BellPoint</a>
-        <a href="#signup" class="btn btn-ghost">Get Launch Updates</a>
-      </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <canvas id="ecoCanvas"></canvas>
-      <div class="hero-visual-fallback">
-        <svg viewBox="0 0 400 400" width="400" height="400">
-          <defs><linearGradient id="hv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#356DFF"/><stop offset="1" stop-color="#38C8D9"/></linearGradient></defs>
-          <g fill="none" stroke="url(#hv)" stroke-width="2" opacity="0.55">
-            <line x1="200" y1="200" x2="80" y2="110"/><line x1="200" y1="200" x2="320" y2="90"/>
-            <line x1="200" y1="200" x2="90" y2="300"/><line x1="200" y1="200" x2="320" y2="310"/>
-            <line x1="200" y1="200" x2="200" y2="60"/><line x1="200" y1="200" x2="60" y2="200"/>
-            <line x1="200" y1="200" x2="340" y2="200"/><line x1="200" y1="200" x2="200" y2="340"/>
-          </g>
-          <circle cx="200" cy="200" r="30" fill="url(#hv)"/>
-          <circle cx="80" cy="110" r="10" fill="#356DFF"/><circle cx="320" cy="90" r="10" fill="#38C8D9"/>
-          <circle cx="90" cy="300" r="10" fill="#38C8D9"/><circle cx="320" cy="310" r="10" fill="#356DFF"/>
-          <circle cx="200" cy="60" r="9" fill="#356DFF"/><circle cx="60" cy="200" r="9" fill="#38C8D9"/>
-          <circle cx="340" cy="200" r="9" fill="#356DFF"/><circle cx="200" cy="340" r="9" fill="#38C8D9"/>
-        </svg>
-      </div>
+  <div class="hero-visual" aria-hidden="true">
+    <canvas id="ecoCanvas"></canvas>
+    <div class="hero-visual-fallback">
+      <svg viewBox="0 0 400 400" width="400" height="400">
+        <defs><linearGradient id="hv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2A036"/><stop offset="1" stop-color="#FFC46B"/></linearGradient></defs>
+        <g fill="none" stroke="url(#hv)" stroke-width="2" opacity="0.4">
+          <line x1="200" y1="200" x2="80" y2="110"/><line x1="200" y1="200" x2="320" y2="90"/>
+          <line x1="200" y1="200" x2="90" y2="300"/><line x1="200" y1="200" x2="320" y2="310"/>
+          <line x1="200" y1="200" x2="200" y2="60"/><line x1="200" y1="200" x2="60" y2="200"/>
+          <line x1="200" y1="200" x2="340" y2="200"/><line x1="200" y1="200" x2="200" y2="340"/>
+        </g>
+        <circle cx="200" cy="200" r="30" fill="url(#hv)"/>
+        <circle cx="80" cy="110" r="10" fill="#F2A036"/><circle cx="320" cy="90" r="10" fill="#FFC46B"/>
+        <circle cx="90" cy="300" r="10" fill="#FFC46B"/><circle cx="320" cy="310" r="10" fill="#F2A036"/>
+        <circle cx="200" cy="60" r="9" fill="#F2A036"/><circle cx="60" cy="200" r="9" fill="#FFC46B"/>
+        <circle cx="340" cy="200" r="9" fill="#F2A036"/><circle cx="200" cy="340" r="9" fill="#FFC46B"/>
+      </svg>
     </div>
   </div>
+  <div class="hero-inner">
+    <span class="hero-status">Building the future of connected commerce</span>
+    <h1>Everything Connected.<span class="em">One Ecosystem.</span></h1>
+    <p class="hero-sub">BellPoint is building a smarter digital ecosystem that brings customers, restaurants, hospitality businesses and suppliers together — simplifying everyday operations, commerce and experiences.</p>
+    <div class="hero-cta">
+      <a href="#ecosystem" class="btn btn-primary">Explore BellPoint</a>
+      <a href="#signup" class="btn btn-ghost">Get Launch Updates</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">Scroll</div>
 </section>
 
 <!-- ===== About ===== -->
@@ -130,22 +129,22 @@
     </div>
     <div class="grid-4">
       <article class="card reveal">
-        <div class="card-ico">👁</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></div>
         <h3>Our Vision</h3>
         <p>One connected ecosystem where businesses and customers operate, purchase and engage seamlessly.</p>
       </article>
       <article class="card reveal">
-        <div class="card-ico">🎯</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
         <h3>Our Mission</h3>
         <p>Simplify hospitality operations, procurement and customer experience through integrated technology.</p>
       </article>
       <article class="card reveal">
-        <div class="card-ico">🧩</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></div>
         <h3>What We Are Building</h3>
         <p>A unified platform connecting restaurants, hotels, suppliers and the customers they serve.</p>
       </article>
       <article class="card reveal">
-        <div class="card-ico">🤝</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div>
         <h3>Who We Serve</h3>
         <p>Businesses of every size — from independent cafes to multi-outlet hospitality groups — and their customers.</p>
       </article>
@@ -154,7 +153,7 @@
 </section>
 
 <!-- ===== Ecosystem ===== -->
-<section class="section section-tint" id="ecosystem">
+<section class="section section-alt" id="ecosystem">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">The BellPoint Ecosystem</span>
@@ -218,31 +217,31 @@
 </section>
 
 <!-- ===== Future Expansion ===== -->
-<section class="section section-navy" id="future">
+<section class="section section-alt" id="future">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow eyebrow-light">Future Expansion</span>
+      <span class="eyebrow">Future Expansion</span>
       <h2>Building Beyond Restaurants.</h2>
       <p class="section-sub">BellPoint's long-term vision extends beyond restaurant operations — into hospitality, broader commerce and intelligent business technology. These are future possibilities, not confirmed launch features.</p>
     </div>
     <div class="grid-4">
-      <article class="card card-dark reveal">
-        <div class="card-ico">🏨</div>
+      <article class="card reveal">
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div>
         <h3>Hospitality</h3>
         <ul class="mini-list"><li>Hotel management solutions</li><li>Guest engagement</li><li>Hospitality operations</li><li>Booking and service integrations</li></ul>
       </article>
-      <article class="card card-dark reveal">
-        <div class="card-ico">📦</div>
+      <article class="card reveal">
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div>
         <h3>Business Commerce</h3>
         <ul class="mini-list"><li>Broader B2B procurement</li><li>Verified supplier networks</li><li>Business services marketplace</li><li>Equipment and infrastructure sourcing</li></ul>
       </article>
-      <article class="card card-dark reveal">
-        <div class="card-ico">🌐</div>
+      <article class="card reveal">
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
         <h3>Customer Ecosystem</h3>
         <ul class="mini-list"><li>Wider local business discovery</li><li>Unified rewards</li><li>Connected customer experiences</li><li>Additional commerce categories</li></ul>
       </article>
-      <article class="card card-dark reveal">
-        <div class="card-ico">⚡</div>
+      <article class="card reveal">
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg></div>
         <h3>Smart Business Technology</h3>
         <ul class="mini-list"><li>AI-assisted business insights</li><li>Demand forecasting</li><li>Intelligent inventory suggestions</li><li>Automated workflows</li></ul>
       </article>
@@ -263,30 +262,30 @@
 </section>
 
 <!-- ===== App Launch ===== -->
-<section class="section section-navy" id="launch">
+<section class="section section-alt" id="launch">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow eyebrow-light">App Launch</span>
+      <span class="eyebrow">App Launch</span>
       <h2>One Ecosystem. Two Experiences.</h2>
       <p class="section-sub">Whether you are running a business or discovering new experiences, BellPoint is being built to bring everything closer together.</p>
     </div>
     <div class="app-grid">
       <article class="app-card reveal">
-        <div class="app-ico">📱</div>
+        <div class="app-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
         <h3>BellPoint Customer App</h3>
         <ul class="mini-list"><li>Discover businesses</li><li>Explore menus</li><li>Order and track</li><li>Earn rewards</li><li>Stay connected</li></ul>
         <div class="store-badges">
-          <span class="store-badge"><span class="store-ico"></span><span class="store-txt"><small>Coming Soon on the</small><strong>App Store</strong></span></span>
-          <span class="store-badge"><span class="store-ico gp"></span><span class="store-txt"><small>Coming Soon on</small><strong>Google Play</strong></span></span>
+          <span class="store-badge"><span class="store-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.528V3a1 1 0 0 1 1-1h0"/><path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21"/></svg></span><span class="store-txt"><small>Coming Soon on the</small><strong>App Store</strong></span></span>
+          <span class="store-badge"><span class="store-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></span><span class="store-txt"><small>Coming Soon on</small><strong>Google Play</strong></span></span>
         </div>
       </article>
       <article class="app-card reveal">
-        <div class="app-ico">🏪</div>
+        <div class="app-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></div>
         <h3>BellPoint Business App</h3>
         <ul class="mini-list"><li>Manage operations</li><li>Monitor orders</li><li>Control inventory</li><li>Purchase supplies</li><li>Track performance</li></ul>
         <div class="store-badges">
-          <span class="store-badge"><span class="store-ico"></span><span class="store-txt"><small>Coming Soon on the</small><strong>App Store</strong></span></span>
-          <span class="store-badge"><span class="store-ico gp"></span><span class="store-txt"><small>Coming Soon on</small><strong>Google Play</strong></span></span>
+          <span class="store-badge"><span class="store-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.528V3a1 1 0 0 1 1-1h0"/><path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21"/></svg></span><span class="store-txt"><small>Coming Soon on the</small><strong>App Store</strong></span></span>
+          <span class="store-badge"><span class="store-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></span><span class="store-txt"><small>Coming Soon on</small><strong>Google Play</strong></span></span>
         </div>
       </article>
     </div>
@@ -306,7 +305,7 @@
 </section>
 
 <!-- ===== Who We Serve ===== -->
-<section class="section section-tint" id="who">
+<section class="section section-alt" id="who">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Who We Serve</span>
@@ -366,7 +365,7 @@
 </section>
 
 <!-- ===== Contact ===== -->
-<section class="section section-tint" id="contact">
+<section class="section section-alt" id="contact">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Contact</span>
@@ -375,17 +374,17 @@
     </div>
     <div class="contact-row reveal">
       <div class="contact-item">
-        <div class="card-ico">✉️</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
         <h3>Email</h3>
         <p><a href="mailto:contact@bellpoint.in">contact@bellpoint.in</a></p>
       </div>
       <div class="contact-item">
-        <div class="card-ico">🌍</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg></div>
         <h3>Market</h3>
         <p>India, with long-term international expansion ambitions.</p>
       </div>
       <div class="contact-item">
-        <div class="card-ico">🚀</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg></div>
         <h3>Status</h3>
         <p>Currently in development — Coming Soon.</p>
       </div>
@@ -403,16 +402,16 @@
         <p class="footer-desc">One connected ecosystem for businesses and customers.</p>
         <div class="footer-social" aria-label="BellPoint on social media — coming soon">
           <span class="social-ic" title="X (Twitter) — coming soon" aria-label="X (Twitter) — coming soon">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.6 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.7H5.3L17.8 20z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.6 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.7H5.3L17.8 20z"/></svg>
           </span>
           <span class="social-ic" title="LinkedIn — coming soon" aria-label="LinkedIn — coming soon">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9z"/></svg>
           </span>
           <span class="social-ic" title="Instagram — coming soon" aria-label="Instagram — coming soon">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.9.07s-3.63 0-4.9-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.63 2.2 15.25 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.77.07-1.08.05-1.66.23-2.05.38-.51.2-.88.44-1.26.82-.38.38-.62.75-.82 1.26-.15.39-.33.97-.38 2.05C2.65 8.48 2.65 8.85 2.65 12s0 3.52.07 4.77c.05 1.08.23 1.66.38 2.05.2.51.44.88.82 1.26.38.38.75.62 1.26.82.39.15.97.33 2.05.38 1.25.07 1.62.07 4.77.07s3.52 0 4.77-.07c1.08-.05 1.66-.23 2.05-.38.51-.2.88-.44 1.26-.82.38-.38.62-.75.82-1.26.15-.39.33-.97.38-2.05.07-1.25.07-1.62.07-4.77s0-3.52-.07-4.77c-.05-1.08-.23-1.66-.38-2.05-.2-.51-.44-.88-.82-1.26a3.4 3.4 0 0 0-1.26-.82c-.39-.15-.97-.33-2.05-.38C15.52 4 15.15 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm5.14-3.15a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.9.07s-3.63 0-4.9-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.63 2.2 15.25 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.77.07-1.08.05-1.66.23-2.05.38-.51.2-.88.44-1.26.82-.38.38-.62.75-.82 1.26-.15.39-.33.97-.38 2.05C2.65 8.48 2.65 8.85 2.65 12s0 3.52.07 4.77c.05 1.08.23 1.66.38 2.05.2.51.44.88.82 1.26.38.38.75.62 1.26.82.39.15.97.33 2.05.38 1.25.07 1.62.07 4.77.07s3.52 0 4.77-.07c1.08-.05 1.66-.23 2.05-.38.51-.2.88-.44 1.26-.82.38-.38.62-.75.82-1.26.15-.39.33-.97.38-2.05.07-1.25.07-1.62.07-4.77s0-3.52-.07-4.77c-.05-1.08-.23-1.66-.38-2.05-.2-.51-.44-.88-.82-1.26a3.4 3.4 0 0 0-1.26-.82c-.39-.15-.97-.33-2.05-.38C15.52 4 15.15 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm5.14-3.15a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
           </span>
           <span class="social-ic" title="Facebook — coming soon" aria-label="Facebook — coming soon">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
           </span>
         </div>
       </div>
