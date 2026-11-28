@@ -178,11 +178,11 @@
 
   /* ---------- Hero entrance: fade + blur in (Ember & Wick Animation) ---------- */
   var heroEls = document.querySelectorAll('.hero-reveal');
-  requestAnimationFrame(function () {
-    requestAnimationFrame(function () {
-      for (var hi = 0; hi < heroEls.length; hi++) heroEls[hi].classList.add('in');
-    });
-  });
+  function revealHero() { for (var hi = 0; hi < heroEls.length; hi++) heroEls[hi].classList.add('in'); }
+  // reveal on load, with a hard fail-safe so the hero is NEVER left hidden
+  if (document.readyState === 'complete') { setTimeout(revealHero, 60); }
+  else { window.addEventListener('load', function () { setTimeout(revealHero, 60); }); }
+  setTimeout(revealHero, 1200);
 
   /* ---------- Scroll reveal (fail-safe: IO + in-viewport + scroll fallback) ---------- */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
