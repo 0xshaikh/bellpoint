@@ -176,8 +176,44 @@
     });
   }
 
+  /* ---------- Hero entrance: fade + blur in (Ember & Wick Animation) ---------- */
+  var heroEls = document.querySelectorAll('.hero-reveal');
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () {
+      for (var hi = 0; hi < heroEls.length; hi++) heroEls[hi].classList.add('in');
+    });
+  });
+
   /* ---------- Scroll reveal (fail-safe: IO + in-viewport + scroll fallback) ---------- */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  // stagger grid children (Ember & Wick: cards fade up with 0.1s stagger)
+  revealEls.forEach(function (r) {
+    if (r.classList.contains('statement')) return;
+    var parent = r.parentElement;
+    if (!parent) return;
+    var sibs = parent.querySelectorAll(':scope > .reveal');
+    var idx = Array.prototype.indexOf.call(sibs, r);
+    if (idx > 0) r.style.transitionDelay = (Math.min(idx, 6) * 0.1) + 's';
+  });
+
+  // brand statement: split into characters for staggered fade-in (0.02s)
+  var stmt = document.querySelector('.statement');
+  if (stmt) {
+    var stext = stmt.textContent.trim();
+    stmt.textContent = '';
+    var frag = document.createDocumentFragment();
+    for (var si = 0; si < stext.length; si++) {
+      var ch = stext[si];
+      if (ch === ' ') { frag.appendChild(document.createTextNode(' ')); continue; }
+      var sc = document.createElement('span');
+      sc.className = 'q-char';
+      sc.textContent = ch;
+      sc.style.transitionDelay = (si * 0.02) + 's';
+      frag.appendChild(sc);
+    }
+    stmt.appendChild(frag);
+  }
 
   function revealInViewport() {
     var vh = window.innerHeight || document.documentElement.clientHeight;

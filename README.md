@@ -13,6 +13,7 @@ This is the corporate brand & ecosystem information website — it is **not** an
 - Static HTML + CSS + vanilla JS (no build step)
 - Fraunces (serif headlines) + Manrope (body) via Google Fonts
 - **Ember & Wick dark design system**: warm near-black `#0F0C08`, candlelit cream `#ECE3D5`, flame amber `#F2A036`, candlelight cursor glow, flicker effect, lucide-style line icons
+- Signature Ember & Wick elements: hero fade+blur-in entrance, 0.1s card reveal stagger, giant italic brand statement (char-by-char fade), footer giant italic wordmark at 14vw / 6% opacity
 - Canvas-based hero ecosystem animation (connected amber nodes)
 - Mobile-first responsive design, independent mobile drawer
 - SEO: semantic HTML, Open Graph + Twitter card metadata, JSON-LD Organization, sitemap.xml, robots.txt
