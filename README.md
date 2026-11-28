@@ -24,12 +24,16 @@ This is the corporate brand & ecosystem information website — it is **not** an
 index.html          # full single-page site
 static/
   style.css         # design system (Ember & Wick dark: amber/cream/near-black)
-  app.js            # nav drawer, hero canvas, candlelight glow, scroll reveal, form
+  app.js            # nav drawer, candlelight glow, scroll reveal, form
 assets/
   bellpoint-mark.svg / -dark.svg      # logo mark (amber, light / dark)
   bellpoint-logo.svg / -dark.svg      # horizontal logo (amber, light / dark)
   bellpoint-icon.svg                  # favicon / app icon (amber on dark)
   bellpoint-og.jpg                    # 1200×630 social preview image (dark theme)
+  hero-restaurant.jpg                 # hero background (warm candlelit restaurant, amber)
+  ecosystem-phone.jpg                 # ecosystem section (hand + phone, warm)
+  solutions-chef.jpg                  # solutions section (chef counter, warm)
+  apps-phone-candle.jpg               # app launch section (phone + candle, warm)
 robots.txt
 sitemap.xml
 ```

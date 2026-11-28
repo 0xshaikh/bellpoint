@@ -99,13 +99,11 @@ p{color:var(--muted)}
 .drawer-links a{padding:13px 0;font-weight:400;color:var(--fg);border-bottom:1px solid var(--border)}
 .drawer-links a.btn{border-bottom:none;margin-top:12px;color:var(--primary-fg)}
 
-/* ===== Hero (full viewport, centered, canvas behind) ===== */
+/* ===== Hero (full viewport, warm candlelit photograph behind) ===== */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:140px 28px 120px}
-.hero-visual{position:absolute;inset:0;z-index:0}
-.hero-visual canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero-visual-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.5}
-.hero::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 60% 50% at 50% 42%,transparent 0%,var(--bg) 92%)}
-.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:220px;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent,var(--bg))}
+.hero-bg{position:absolute;inset:0;z-index:0;background:url('../assets/hero-restaurant.jpg') center/cover no-repeat;filter:brightness(.72) saturate(1.06)}
+.hero::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 70% 58% at 50% 44%,rgba(15,12,8,.30) 0%,rgba(15,12,8,.88) 100%)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:300px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(15,12,8,0),var(--bg) 92%)}
 .hero-inner{position:relative;z-index:2;max-width:920px}
 .hero-status{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--primary);display:inline-block;border:1px solid var(--border-2);border-radius:999px;padding:9px 20px;margin-bottom:34px;background:rgba(15,12,8,.5)}
 .hero h1{margin:0 0 26px;font-size:clamp(50px,7.5vw,110px)}
@@ -129,6 +127,10 @@ html.js .hero-reveal[data-d="3"]{transition-delay:.6s}
 .section-head{text-align:center;max-width:760px;margin:0 auto 64px}
 .section-head h2{margin:18px 0 20px}
 .section-sub{font-size:1.06rem;color:var(--muted)}
+.section-media{position:relative;margin:44px 0 60px;border-radius:20px;overflow:hidden;border:1px solid var(--border);aspect-ratio:2.15/1;background:var(--card)}
+.section-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s ease}
+.section-media::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 42%,rgba(15,12,8,.66) 100%)}
+.section-media:hover img{transform:scale(1.04)}
 .eyebrow{display:inline-block;font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--primary);border:1px solid var(--border-2);padding:7px 18px;border-radius:999px}
 .eyebrow-light{color:var(--primary-2)}
 
@@ -181,10 +183,12 @@ html.js .hero-reveal[data-d="3"]{transition-delay:.6s}
 .app-card h3{font-size:1.45rem;margin-bottom:16px}
 .app-card .mini-list{text-align:left;max-width:280px;margin:0 auto 26px}
 .store-badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.store-badge{display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:10px 18px;cursor:not-allowed;opacity:.9}
-.store-badge small{display:block;font-size:.6rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-.store-badge strong{display:block;font-size:.9rem;color:var(--fg);font-weight:600}
-.store-ico{width:22px;height:22px;color:var(--fg)}
+.store-badge{display:inline-flex;align-items:center;gap:11px;width:172px;height:52px;background:#000;border:1px solid #3a332b;border-radius:12px;padding:0 16px;cursor:not-allowed;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.store-badge:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.55),0 0 0 1px rgba(242,160,54,.16);border-color:var(--border-2)}
+.badge-logo{width:26px;height:26px;flex:none;color:#fff}
+.badge-txt{display:flex;flex-direction:column;line-height:1.15;text-align:left}
+.badge-txt small{font-size:.6rem;color:var(--fg);letter-spacing:.06em;text-transform:uppercase;opacity:.92}
+.badge-txt strong{font-size:.95rem;color:var(--fg);font-weight:600;letter-spacing:.01em}
 
 /* ===== Signup ===== */
 .signup-wrap{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:28px;padding:56px}
