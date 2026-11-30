@@ -1,889 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BellPoint | Everything Connected. One Ecosystem.</title>
-<meta name="description" content="BellPoint is building a connected hospitality technology and commerce ecosystem that brings businesses, customers, suppliers, manufacturers and service providers together — simplifying operations, procurement and everyday business experiences.">
-<meta name="robots" content="index, follow">
-<link rel="icon" href="assets/bellpoint-icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/bellpoint-icon.svg">
-<meta name="theme-color" content="#F7F6F2">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BellPoint — Connected Hospitality &amp; Commerce Ecosystem</title>
+<meta name="description" content="BellPoint is building a connected hospitality and commerce ecosystem — bringing businesses, customers, suppliers and service providers together through one integrated technology and commerce platform.">
 <link rel="canonical" href="https://0xshaikh.github.io/bellpoint/">
-<!-- Open Graph -->
+<meta property="og:title" content="BellPoint — Everything Connected. One Ecosystem.">
+<meta property="og:description" content="A connected hospitality and commerce ecosystem for businesses, customers, suppliers and service providers.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="BellPoint">
-<meta property="og:title" content="BellPoint | Everything Connected. One Ecosystem.">
-<meta property="og:description" content="One connected ecosystem for hospitality businesses, customers, suppliers and service providers. BellPoint connects operations, procurement, commerce and customer engagement.">
 <meta property="og:url" content="https://0xshaikh.github.io/bellpoint/">
 <meta property="og:image" content="https://0xshaikh.github.io/bellpoint/assets/bellpoint-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="BellPoint — One Connected Ecosystem for Hospitality, Procurement and Commerce">
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BellPoint | Everything Connected. One Ecosystem.">
-<meta name="twitter:description" content="One connected ecosystem for hospitality businesses, customers, suppliers and service providers.">
-<meta name="twitter:image" content="https://0xshaikh.github.io/bellpoint/assets/bellpoint-og.jpg">
-<meta name="twitter:image:alt" content="BellPoint — One Connected Ecosystem">
-<!-- Structured data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "BellPoint",
-  "url": "https://0xshaikh.github.io/bellpoint/",
-  "logo": "https://0xshaikh.github.io/bellpoint/assets/bellpoint-mark.svg",
-  "description": "BellPoint is a technology platform being developed to connect hospitality businesses, customers, suppliers, manufacturers and service providers through one integrated ecosystem.",
-  "email": "contact@bellpoint.in",
-  "areaServed": "IN",
-  "slogan": "Everything Connected. One Ecosystem."
-}
-</script>
+<link rel="icon" type="image/svg+xml" href="assets/bellpoint-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,700;1,300;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
-
-<!-- ===== Navbar ===== -->
-<header class="nav" id="top">
-  <div class="nav-inner container">
-    <a href="#top" class="nav-brand" aria-label="BellPoint home">
-      <img src="assets/bellpoint-mark.svg" alt="BellPoint logo" width="30" height="30">
-      <span>Bell<span class="bp">Point</span></span>
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#top">Home</a>
-      <a href="#ecosystem">Ecosystem</a>
-      <a href="#solutions">Solutions</a>
-      <a href="#industries">Industries</a>
-      <a href="#marketplace">Marketplace</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#roadmap">Roadmap</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav-right">
-      <a href="#signup" class="btn btn-primary btn-sm">Partner With BellPoint</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</header>
-
-<!-- Mobile drawer -->
-<div class="drawer" id="drawer" hidden>
-  <nav class="drawer-links" aria-label="Mobile">
-    <a href="#top">Home</a>
-    <a href="#ecosystem">Ecosystem</a>
-    <a href="#solutions">Solutions</a>
-    <a href="#industries">Industries</a>
-    <a href="#marketplace">Marketplace</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#roadmap">Roadmap</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-    <a href="#signup" class="btn btn-primary">Partner With BellPoint</a>
-  </nav>
-</div>
+<header id="siteNav" class="nav"></header>
 
 <main>
-
-<!-- ===== Hero ===== -->
-<section class="hero" id="hero">
-  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="container">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <span class="hero-status"><span class="dot"></span>Building the connected ecosystem</span>
-        <h1>Everything Connected.<span class="em">One Ecosystem.</span></h1>
-        <p class="hero-sub">BellPoint is building a connected technology and commerce ecosystem that brings hospitality businesses, customers, suppliers and service providers together — simplifying operations, procurement and everyday business experiences.</p>
-        <div class="hero-cta">
-          <a href="#ecosystem" class="btn btn-primary">Explore the Ecosystem
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
-          <a href="#signup" class="btn btn-ghost">Become a Partner</a>
-        </div>
-        <p class="hero-note"><span class="pill pill-amber"><span class="dot"></span>In Development</span> <span class="pill pill-blue"><span class="dot"></span>Planned Ecosystem</span> <span class="pill pill-mute">Bhiwandi · India</span></p>
+  <!-- 1. HERO -->
+  <section class="hero">
+    <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-bg-text" aria-hidden="true">BellPoint</div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-chips hero-eyebrow">
+        <span class="chip anim-chip" style="--d:0s"><i class="dot"></i>Technology</span>
+        <span class="chip anim-chip" style="--d:.15s"><i class="dot"></i>Commerce</span>
+        <span class="chip anim-chip" style="--d:.3s"><i class="dot"></i>Hospitality</span>
       </div>
-      <div class="hero-visual">
-        <div class="eco-illus" role="img" aria-label="Diagram of the BellPoint ecosystem connecting businesses, customers, suppliers, manufacturers, service providers and events and catering around one central platform">
-          <svg viewBox="0 0 520 470" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="bpCore" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#F2A036"/><stop offset="1" stop-color="#E8940A"/>
-              </linearGradient>
-            </defs>
-            <!-- edges -->
-            <g class="eco-edges" stroke="rgba(242,160,54,0.35)" stroke-width="1.4" stroke-dasharray="3 5">
-              <line x1="260" y1="230" x2="260" y2="92"/>
-              <line x1="260" y1="230" x2="122" y2="162"/>
-              <line x1="260" y1="230" x2="398" y2="162"/>
-              <line x1="260" y1="230" x2="118" y2="318"/>
-              <line x1="260" y1="230" x2="402" y2="318"/>
-              <line x1="260" y1="230" x2="260" y2="384"/>
-            </g>
-            <!-- core -->
-            <circle class="eco-core" cx="260" cy="230" r="54" fill="url(#bpCore)"/>
-            <circle class="eco-core-ring" cx="260" cy="230" r="54" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
-            <text x="260" y="222" text-anchor="middle" fill="#1C1204" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700">Bell</text>
-            <text x="260" y="244" text-anchor="middle" fill="#1C1204" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700">Point</text>
-            <!-- nodes: (label, x, y) -->
-            <g class="eco-nodes" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">
-              <!-- Businesses -->
-              <rect class="eco-node" x="196" y="70" width="128" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="216" cy="92" r="3" fill="#F2A036"/><text x="226" y="96" fill="#F4F2EC">Businesses</text>
-              <!-- Customers -->
-              <rect class="eco-node" x="46" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="66" cy="162" r="3" fill="#F2A036"/><text x="76" y="166" fill="#F4F2EC">Customers</text>
-              <!-- Suppliers -->
-              <rect class="eco-node" x="322" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="342" cy="162" r="3" fill="#F2A036"/><text x="352" y="166" fill="#F4F2EC">Suppliers</text>
-              <!-- Manufacturers -->
-              <rect class="eco-node" x="30" y="296" width="176" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="50" cy="318" r="3" fill="#F2A036"/><text x="60" y="322" fill="#F4F2EC">Manufacturers</text>
-              <!-- Service Providers -->
-              <rect class="eco-node" x="316" y="296" width="174" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="336" cy="318" r="3" fill="#F2A036"/><text x="346" y="322" fill="#F4F2EC">Service Providers</text>
-              <!-- Events & Catering -->
-              <rect class="eco-node" x="176" y="362" width="168" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle class="eco-dot" cx="196" cy="384" r="3" fill="#F2A036"/><text x="206" y="388" fill="#F4F2EC">Events &amp; Catering</text>
-            </g>
-          </svg>
-        </div>
+      <h1 class="h1 anim-hero" style="--d:.15s">Everything Connected.<br><span class="em">One Ecosystem.</span></h1>
+      <p class="hero-sub anim-hero" style="--d:.35s">Connecting hospitality businesses, customers, suppliers and service providers through one integrated technology and commerce ecosystem.</p>
+      <div class="btn-row center anim-hero" style="--d:.5s">
+        <a href="ecosystem.html" class="btn btn-lg">Explore the Ecosystem</a>
+        <a href="contact.html" class="btn-outline btn-lg">Become a Partner</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== Ecosystem marquee ===== -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Restaurants</span><i>·</i><span>Cafés</span><i>·</i><span>Hotels</span><i>·</i><span>Cloud Kitchens</span><i>·</i><span>Banquet Halls</span><i>·</i><span>Caterers</span><i>·</i><span>Event Companies</span><i>·</i><span>Suppliers</span><i>·</i><span>Manufacturers</span><i>·</i><span>Distributors</span><i>·</i><span>Service Providers</span><i>·</i><span>Customers</span><i>·</i>
-    <span>Restaurants</span><i>·</i><span>Cafés</span><i>·</i><span>Hotels</span><i>·</i><span>Cloud Kitchens</span><i>·</i><span>Banquet Halls</span><i>·</i><span>Caterers</span><i>·</i><span>Event Companies</span><i>·</i><span>Suppliers</span><i>·</i><span>Manufacturers</span><i>·</i><span>Distributors</span><i>·</i><span>Service Providers</span><i>·</i><span>Customers</span><i>·</i>
-  </div>
-</div>
-
-<!-- ===== What is BellPoint ===== -->
-<section class="section" id="about">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">What is BellPoint?</span>
-      <h2>One Connected Ecosystem for Hospitality, <span class="em">Procurement and Commerce</span></h2>
-      <p class="section-sub">BellPoint is being developed as a connected hospitality and commerce ecosystem — not just a QR menu, POS or delivery app. It connects business operations, procurement, customer engagement and essential services in one integrated platform.</p>
-    </div>
-    <div class="grid-4">
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg></div>
-        <h3>Our Vision</h3>
-        <p>One connected ecosystem where hospitality businesses, customers, suppliers and service providers operate, purchase and engage seamlessly.</p>
-      </article>
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
-        <h3>Our Mission</h3>
-        <p>Simplify hospitality operations, procurement, discovery and customer experience through one connected platform.</p>
-      </article>
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div>
-        <h3>Who It Connects</h3>
-        <p>Businesses, customers, suppliers, manufacturers, distributors, caterers, event businesses and hospitality operators.</p>
-      </article>
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.24 7.76 2.83-2.83"/><path d="M22 12h-4"/><path d="m19.07 19.07-2.83-2.83"/><path d="M12 22v-4"/><path d="m7.76 16.24-2.83 2.83"/><path d="M4 12H0"/><path d="m7.76 7.76-2.83-2.83"/></svg></div>
-        <h3>What We Are Building</h3>
-        <p>Connected hospitality operations, procurement and supplier discovery, customer engagement and custom sourcing solutions.</p>
-      </article>
+  <!-- marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Restaurants &amp; Cafés <i>·</i></span><span>Hotels &amp; Hospitality <i>·</i></span><span>Catering <i>·</i></span><span>Events &amp; Weddings <i>·</i></span><span>Cloud Kitchens <i>·</i></span><span>Corporate Food Services <i>·</i></span><span>Supplier Network <i>·</i></span><span>Custom-Branded Water <i>·</i></span>
+      <span>Restaurants &amp; Cafés <i>·</i></span><span>Hotels &amp; Hospitality <i>·</i></span><span>Catering <i>·</i></span><span>Events &amp; Weddings <i>·</i></span><span>Cloud Kitchens <i>·</i></span><span>Corporate Food Services <i>·</i></span><span>Supplier Network <i>·</i></span><span>Custom-Branded Water <i>·</i></span>
     </div>
   </div>
-</section>
 
-<!-- ===== The Connected Ecosystem ===== -->
-<section class="section section-alt" id="ecosystem">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">The BellPoint Ecosystem</span>
-      <h2>Four Connected Experiences. <span class="em">One Ecosystem.</span></h2>
-      <p class="section-sub">BellPoint connects the people and businesses at the heart of hospitality — business operations, customer discovery, supplier procurement and essential services — through one integrated ecosystem.</p>
-    </div>
-    <div class="eco-grid">
-      <!-- A. Business -->
-      <article class="eco-panel reveal">
-        <div class="eco-badge">A</div>
-        <h3>BellPoint Business</h3>
-        <p class="eco-lead">For restaurants, cafés, hotels, cloud kitchens, banquet halls, caterers, event companies and multi-outlet hospitality groups.</p>
-        <div class="eco-group">
-          <h4>Restaurant Operations</h4>
-          <ul><li>POS and billing</li><li>GST billing support</li><li>Order management</li><li>Kitchen Display System</li><li>Table management</li><li>QR menu</li><li>QR table ordering</li><li>NFC-enabled experiences</li><li>Dine-in, takeaway &amp; direct online orders</li><li>Staff roles and permissions</li><li>Multi-terminal operations</li><li>Multi-outlet management</li><li>Sales closing and reports</li></ul>
-        </div>
-        <div class="eco-group">
-          <h4>Inventory and Cost Control</h4>
-          <ul><li>Raw-material inventory</li><li>Ingredient management</li><li>Recipe management</li><li>Recipe costing</li><li>Food-cost analysis</li><li>Stock movement</li><li>Wastage tracking</li><li>Low-stock alerts</li><li>Purchase history</li><li>Supplier comparison</li><li>Reorder suggestions</li><li>Stock forecasting</li></ul>
-        </div>
-        <div class="eco-group">
-          <h4>Restaurant Management</h4>
-          <ul><li>Customer database</li><li>Loyalty and rewards</li><li>Offers and promotions</li><li>Customer feedback</li><li>Expense tracking</li><li>Profitability reports</li><li>Sales analytics</li><li>Staff management</li><li>Performance dashboards</li></ul>
-        </div>
-        <div class="eco-group">
-          <h4>Delivery Order Management</h4>
-          <ul><li>Direct order management</li><li>Order status tracking</li><li>Potential integration with third-party delivery platforms</li><li>Consolidated order management where officially supported</li></ul>
-        </div>
-        <p class="eco-note">Delivery platform integration is not guaranteed — it would only be added where an actual approved integration exists.</p>
-      </article>
-      <!-- B. Customer -->
-      <article class="eco-panel eco-panel-dark reveal">
-        <div class="eco-badge">B</div>
-        <h3>BellPoint Customer</h3>
-        <p class="eco-lead">For people discovering and interacting with participating businesses.</p>
-        <div class="eco-group">
-          <h4>Discover and Experience</h4>
-          <ul><li>Discover nearby restaurants</li><li>Discover cafés and hotels</li><li>Explore menus</li><li>View business information</li><li>Digital ordering</li><li>Dine-in experiences</li><li>Takeaway</li><li>Direct ordering</li><li>Order tracking</li></ul>
-        </div>
-        <div class="eco-group">
-          <h4>Rewards and Engagement</h4>
-          <ul><li>Loyalty points</li><li>Rewards</li><li>Offers and promotions</li><li>Customer reviews</li><li>Feedback</li><li>Personalised discovery</li></ul>
-        </div>
-        <p class="eco-note">Customer discovery and business operations are connected through the BellPoint ecosystem. A customer app will be announced only when it actually exists.</p>
-      </article>
-      <!-- C. Supplier -->
-      <article class="eco-panel eco-panel-dark reveal">
-        <div class="eco-badge">C</div>
-        <h3>BellPoint Supplier</h3>
-        <p class="eco-lead">For manufacturers, wholesalers, distributors, importers, local suppliers and hotel, restaurant and equipment suppliers.</p>
-        <div class="eco-group">
-          <h4>Supplier Capabilities</h4>
-          <ul><li>Supplier registration</li><li>Business verification</li><li>Product catalogue</li><li>Product categories</li><li>Brand and specification info</li><li>Minimum order quantity</li><li>Bulk pricing</li><li>Location-based delivery coverage</li><li>Stock availability</li><li>Buyer enquiries</li><li>Purchase requests</li><li>Quotations</li><li>Digital purchase orders</li><li>Order tracking</li><li>Supplier performance records</li><li>Buyer–supplier communication</li><li>Invoice and payment tracking</li><li>Supplier dashboard</li></ul>
-        </div>
-        <p class="eco-note">A registered supplier is not automatically verified. BellPoint will clearly distinguish registered suppliers from verified suppliers.</p>
-      </article>
-      <!-- D. Services -->
-      <article class="eco-panel reveal">
-        <div class="eco-badge">D</div>
-        <h3>BellPoint Services</h3>
-        <p class="eco-lead">For service providers supporting hospitality and commercial businesses.</p>
-        <div class="eco-group">
-          <h4>Future Capabilities</h4>
-          <ul><li>Equipment installation</li><li>Kitchen equipment repair</li><li>Refrigeration maintenance</li><li>Commercial kitchen services</li><li>Cleaning and housekeeping services</li><li>Laundry services</li><li>Pest-control service discovery</li><li>Staffing and recruitment</li><li>Restaurant setup assistance</li><li>Marketing and branding services</li><li>Logistics and transportation</li><li>Waste collection and recycling</li><li>Business service partnerships</li></ul>
-        </div>
-        <p class="eco-note">These are planned or future services and are clearly labelled as such.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Who We Serve ===== -->
-<section class="section" id="who">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Who We Serve</span>
-      <h2>Built for the Whole Ecosystem.</h2>
-      <p class="section-sub">From independent cafés to multi-outlet hospitality groups, from local suppliers to national manufacturers — BellPoint is designed around the people who keep hospitality running.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></div><h3>Restaurants and Cafés</h3><p>Ordering, billing, inventory, recipe costing, procurement, loyalty and analytics designed for everyday restaurant operations.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div><h3>Hotels and Hospitality</h3><p>Hospitality procurement, linen and amenities sourcing, housekeeping supplies, equipment and maintenance services.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div><h3>Caterers and Event Businesses</h3><p>Bulk procurement, event workflows, menu costing, supplier quotations, custom water bottles and event budgeting.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><h3>Suppliers and Manufacturers</h3><p>A connected procurement and supplier network for sourcing, quotations, purchase orders and delivery tracking.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg></div><h3>Service Providers</h3><p>Maintenance, laundry, cleaning, equipment installation, staffing and other business services for hospitality.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Customers</h3><p>Discovery, digital ordering, loyalty, rewards and engagement through one connected customer experience.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Business Solutions ===== -->
-<section class="section section-alt" id="solutions">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Business Solutions</span>
-      <h2>Built Around How Businesses Work.</h2>
-      <p class="section-sub">Planned solutions across operations, procurement, engagement and intelligence — designed for the hospitality ecosystem. Every capability below is planned and will be announced as it becomes available.</p>
-    </div>
-    <div class="grid-3" id="solutionsGrid"></div>
-  </div>
-</section>
-
-<!-- ===== Industries & Solutions verticals ===== -->
-<section class="section" id="industries">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Industries and Solutions</span>
-      <h2>Built for Every Hospitality Vertical.</h2>
-      <p class="section-sub">BellPoint is designed for the distinct needs of restaurants, hotels, caterers, event businesses, cloud kitchens and institutional food services — not a one-size-fits-all restaurant tool.</p>
-    </div>
-    <div class="grid-3">
-      <!-- A. Restaurants -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Restaurants and Cafés</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">POS, digital menu, QR and NFC experiences, table management, kitchen operations, inventory, recipe costing, procurement and loyalty.</p>
-        <div class="v-group"><h4>Solutions</h4><ul><li>POS and billing</li><li>Digital menu</li><li>QR and NFC experiences</li><li>Table management</li><li>Kitchen operations</li><li>Inventory</li><li>Recipe costing</li><li>Procurement</li><li>Supplier network</li><li>Customer loyalty</li><li>Direct ordering</li><li>Analytics</li><li>Equipment sourcing</li><li>Maintenance</li><li>Branded water</li><li>Marketing services</li></ul></div>
-      </article>
-      <!-- B. Hotels -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Hotels and Hospitality</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">A separate major vertical — hospitality procurement and services network, not just restaurant POS. Hotel operations, procurement, linen, amenities, housekeeping and equipment sourcing.</p>
-        <div class="v-group"><h4>Hotel Operations</h4><ul><li>Hotel business profiles</li><li>Hospitality procurement</li><li>Department-wise purchasing</li><li>Supplier discovery</li><li>Purchase requests</li><li>Vendor quotations</li><li>Order tracking</li><li>Guest amenity sourcing</li><li>Housekeeping supply management</li><li>Laundry supply sourcing</li><li>Maintenance services</li></ul></div>
-        <div class="v-group"><h4>Hotel Linen and Textile Marketplace</h4><ul><li>Bedsheets</li><li>Pillowcases</li><li>Duvet covers</li><li>Blankets</li><li>Comforters</li><li>Bath towels</li><li>Hand towels</li><li>Face towels</li><li>Bath mats</li><li>Bathrobes</li><li>Pool towels</li><li>Tablecloths</li><li>Table runners</li><li>Napkins</li><li>Kitchen towels</li><li>Staff uniforms</li><li>Curtains</li><li>Mattress protectors</li></ul></div>
-        <div class="v-group"><h4>Hotel Amenities</h4><ul><li>Soap</li><li>Shampoo</li><li>Conditioner</li><li>Dental kits</li><li>Shaving kits</li><li>Shower caps</li><li>Slippers</li><li>Vanity kits</li><li>Toiletries</li><li>Guest welcome kits</li><li>Tissue products</li><li>Dispensers</li><li>Custom-branded amenities</li></ul></div>
-        <div class="v-group"><h4>Housekeeping and Cleaning</h4><ul><li>Cleaning chemicals</li><li>Floor cleaners</li><li>Glass cleaners</li><li>Disinfectants</li><li>Laundry chemicals</li><li>Garbage bags</li><li>Cleaning tools</li><li>Mops</li><li>Housekeeping carts</li><li>Hygiene products</li><li>Cleaning equipment</li></ul></div>
-        <div class="v-group"><h4>Hotel Equipment and Infrastructure</h4><ul><li>Mattresses</li><li>Pillows</li><li>Furniture</li><li>Kitchen equipment</li><li>Refrigeration</li><li>Commercial laundry equipment</li><li>Crockery</li><li>Cutlery</li><li>Glassware</li><li>Buffet equipment</li><li>Trolleys</li><li>Storage systems</li><li>Maintenance and repair services</li></ul></div>
-        <p class="bottle-note" style="margin-top:16px">A full Property Management System or room-booking system is not part of these planned workflows and is not claimed to be available.</p>
-      </article>
-      <!-- C. Catering -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Catering Businesses</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">For wedding caterers, corporate caterers, institutional caterers, outdoor catering companies, bulk food suppliers and party caterers.</p>
-        <div class="v-group"><h4>Planned Features</h4><ul><li>Event-wise procurement</li><li>Bulk grocery sourcing</li><li>Ingredient quotations</li><li>Per-plate cost calculation</li><li>Menu costing</li><li>Ingredient quantity estimation</li><li>Bulk order management</li><li>Supplier comparison</li><li>Delivery coordination</li><li>Event-specific purchase orders</li><li>Disposable and packaging procurement</li><li>Equipment sourcing</li><li>Temporary staff discovery</li><li>Custom-branded water bottles</li><li>Event expense tracking</li><li>Client quotation management</li><li>Advance and balance payment tracking</li></ul></div>
-        <p class="bottle-note" style="margin-top:16px">Automated cost calculations will be available only once the underlying product is built — they are not promised today.</p>
-      </article>
-      <!-- D. Events -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Event Management and Weddings</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">For wedding planners, event management companies, banquet operators, party organisers, corporate, exhibition and conference organisers.</p>
-        <div class="v-group"><h4>Planned Services</h4><ul><li>Event-specific supplier discovery</li><li>Bulk procurement</li><li>Catering partner discovery</li><li>Custom water bottles</li><li>Custom event packaging</li><li>Disposable products</li><li>Tables and chairs</li><li>Buffet equipment</li><li>Crockery and cutlery</li><li>Event staff discovery</li><li>Transportation</li><li>Vendor quotations</li><li>Purchase tracking</li><li>Event budgets</li><li>Event expense management</li><li>Supplier coordination</li></ul></div>
-        <p class="bottle-note" style="margin-top:16px">Custom-branded water bottles are a prominent planned offering for weddings, corporate events, hotels and catering businesses.</p>
-      </article>
-      <!-- E. Cloud Kitchens -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Cloud Kitchens and Food Brands</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">For cloud kitchen operators and food brands managing multiple concepts and outlets.</p>
-        <div class="v-group"><h4>Solutions</h4><ul><li>Kitchen operations</li><li>Order management</li><li>Inventory</li><li>Ingredient procurement</li><li>Recipe costing</li><li>Packaging</li><li>Direct ordering</li><li>Brand management</li><li>Multi-brand management</li><li>Performance reports</li></ul></div>
-      </article>
-      <!-- F. Corporate/Institutional -->
-      <article class="vertical-card reveal">
-        <div class="vertical-card-head"><h3>Corporate and Institutional Food Services</h3><span class="pill pill-amber"><span class="dot"></span>Planned</span></div>
-        <p class="v-desc">For corporate cafeterias, office and institutional food contractors, hospital and industrial canteens and institutional kitchens.</p>
-        <div class="v-group"><h4>Planned Capabilities</h4><ul><li>Bulk procurement</li><li>Recurring orders</li><li>Supplier quotations</li><li>Contract-based purchasing</li><li>Inventory</li><li>Cost monitoring</li><li>Delivery coordination</li></ul></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Procurement Marketplace ===== -->
-<section class="section section-alt" id="marketplace">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Procurement Marketplace</span>
-      <h2>One Connected Procurement Network <span class="em">for Hospitality Businesses.</span></h2>
-      <p class="section-sub">BellPoint aims to help buyers discover suppliers, compare quotations and manage purchasing across food, packaging, kitchen supplies and hotel supplies.</p>
-    </div>
-    <div class="proc-grid">
-      <article class="proc-cat reveal">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>Food and Grocery</h3>
-        <ul><li>Rice</li><li>Wheat</li><li>Atta and flour</li><li>Dal and pulses</li><li>Sugar</li><li>Salt</li><li>Cooking oil</li><li>Spices</li><li>Dry fruits</li><li>Packaged food</li><li>Sauces</li><li>Condiments</li><li>Dairy</li><li>Eggs</li><li>Meat</li><li>Poultry</li><li>Fish</li><li>Frozen food</li><li>Vegetables</li><li>Fruits</li><li>Bakery ingredients</li><li>Beverages</li></ul>
-      </article>
-      <article class="proc-cat reveal">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>Packaging and Disposables</h3>
-        <ul><li>Food containers</li><li>Paper cups</li><li>Plastic cups where legally permitted</li><li>Paper bags</li><li>Carry bags</li><li>Aluminium foil</li><li>Cling film</li><li>Food wrapping materials</li><li>Takeaway packaging</li><li>Tissue paper</li><li>Disposable cutlery</li><li>Food-grade packaging</li><li>Custom packaging</li></ul>
-      </article>
-      <article class="proc-cat reveal">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg>Kitchen and Restaurant Supplies</h3>
-        <ul><li>Commercial kitchen equipment</li><li>Cooking equipment</li><li>Refrigeration</li><li>Storage racks</li><li>Utensils</li><li>Cookware</li><li>Crockery</li><li>Cutlery</li><li>Glassware</li><li>Kitchen tools</li><li>Cleaning equipment</li><li>POS accessories</li></ul>
-      </article>
-      <article class="proc-cat reveal">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg>Hotel Supplies</h3>
-        <ul><li>Linen</li><li>Towels</li><li>Bedsheets</li><li>Amenities</li><li>Cleaning chemicals</li><li>Housekeeping products</li><li>Furniture</li><li>Laundry supplies</li><li>Guest supplies</li></ul>
-      </article>
-    </div>
-    <div class="section-head-left reveal" style="margin-top:56px">
-      <span class="eyebrow">Procurement Workflow</span>
-      <h2>How a Purchase Moves Through BellPoint.</h2>
-    </div>
-    <div class="flow">
-      <div class="flow-step reveal"><div class="fn">1</div><p>Business registers on the platform.</p></div>
-      <div class="flow-step reveal"><div class="fn">2</div><p>Business selects the products it needs.</p></div>
-      <div class="flow-step reveal"><div class="fn">3</div><p>Business submits a purchase request.</p></div>
-      <div class="flow-step reveal"><div class="fn">4</div><p>Suppliers provide quotations.</p></div>
-      <div class="flow-step reveal"><div class="fn">5</div><p>Buyer compares specification, price, MOQ and delivery.</p></div>
-      <div class="flow-step reveal"><div class="fn">6</div><p>Buyer chooses a supplier.</p></div>
-      <div class="flow-step reveal"><div class="fn">7</div><p>Purchase order is created.</p></div>
-      <div class="flow-step reveal"><div class="fn">8</div><p>Delivery and order status are tracked.</p></div>
-      <div class="flow-step reveal"><div class="fn">9</div><p>Invoice and payment status are recorded.</p></div>
-    </div>
-    <div class="disclaimer reveal">
-      <strong>Collective buying (future):</strong> BellPoint may aggregate demand from multiple businesses to help them negotiate better bulk purchasing terms. BellPoint does not guarantee savings and does not claim it always offers the lowest price. Product quality, grade, availability, MOQ, GST and delivery cost all affect final landed prices.
-    </div>
-  </div>
-</section>
-
-<!-- ===== Custom-Branded Water Bottles ===== -->
-<section class="section" id="water">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Custom-Branded Water Bottles</span>
-      <h2>Make Every Bottle <span class="em">Part of Your Brand.</span></h2>
-      <p class="section-sub">A custom-branded packaged drinking water sourcing solution for restaurants, hotels, caterers, weddings and corporate events.</p>
-    </div>
-    <article class="bottle-feature reveal">
-      <figure class="bottle-media"><img src="assets/custom-bottle.jpg" alt="A premium PET packaged drinking water bottle with a white label showing the placeholder text YOUR BRAND above PREMIUM WATER, Specially Packed for You and DRIVE YOUR DREAMS — an example of BellPoint's planned custom branded water service" loading="lazy" decoding="async"></figure>
-      <div class="bottle-body">
-        <span class="pill pill-amber"><span class="dot"></span>Planned</span>
-        <h3>Custom-Branded Drinking Water</h3>
-        <p>Your brand, on every bottle. A planned BellPoint service that lets a business put its own name and custom label onto premium packaged drinking water — a quiet, everyday brand touchpoint for guests and clients.</p>
-        <ul class="mini-list">
-          <li>Business logo and brand name on the label</li>
-          <li>Custom label design and event-specific branding</li>
-          <li>QR code on label where compliant</li>
-          <li>Multiple bottle sizes for bulk orders</li>
-        </ul>
-        <div class="bottle-sizes"><span>250 ml</span><span>300 ml</span><span>500 ml</span><span>750 ml</span><span>1 litre</span></div>
-        <a href="#signup" class="btn btn-primary">Request a Custom Bottle Quote</a>
-        <p class="bottle-note">The initial model may use existing bottle moulds and licensed third-party manufacturers rather than BellPoint owning its own bottling plant. BellPoint does not manufacture water and does not own bottling facilities. Manufacturing, packaging, labelling and distribution must comply with applicable FSSAI and other legal requirements; mandatory declarations must remain visible and no label design should hide statutory product information. Not every supplier is licensed or approved without verification. Example label uses the placeholder "YOUR BRAND" — a real bottle would carry a customer's own branding.</p>
+  <!-- 2. THE ECOSYSTEM -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">The Ecosystem</p>
+        <h2 class="h2 reveal d1">One platform. Four connected groups.</h2>
+        <p class="lead reveal d2">BellPoint sits at the centre — linking businesses, their customers, suppliers and the service providers who keep hospitality running.</p>
       </div>
-    </article>
-  </div>
-</section>
-
-<!-- ===== Supplier Network ===== -->
-<section class="section section-alt" id="suppliers">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Supplier Network</span>
-      <h2>One Network for Suppliers and Service Providers.</h2>
-      <p class="section-sub">Manufacturers, wholesalers, distributors, importers and local suppliers reach hospitality buyers through a connected procurement network.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><h3>Who Can Join</h3><p>Manufacturers, wholesalers, distributors, importers, local suppliers, hotel and restaurant suppliers, equipment and packaging manufacturers and service providers.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div><h3>Capabilities</h3><p>Product catalogue and categories, brand and specification information, minimum order quantity, bulk pricing, delivery coverage, stock availability and digital purchase orders.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg></div><h3>Engagement</h3><p>Buyer enquiries, purchase requests, quotations, order tracking, performance records, buyer–supplier communication and a supplier dashboard.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Supplier Verification & Trust ===== -->
-<section class="section" id="verification">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Supplier Verification and Trust</span>
-      <h2>Registered Is Not <span class="em">Verified.</span></h2>
-      <p class="section-sub">BellPoint clearly separates registration from verification. A paid registration never automatically produces a Verified badge.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg></div>
-        <h3>Business Registration</h3>
-        <p>One-time registration fee of <strong>₹199</strong> helps discourage casual or spam registrations. It does not automatically mean a business is verified — verification is a separate process. Applicable terms and any refund policy are shown before payment. For selected pilot businesses, BellPoint may offer a registration fee waiver.</p>
-      </article>
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
-        <h3>Verification Process</h3>
-        <p>Depending on business category and applicable requirements: mobile OTP, email verification, owner or authorised representative details, business address, GSTIN where applicable, FSSAI licence or registration where applicable, and other relevant documents. Bank verification happens before eligible payouts. GST and FSSAI are never made mandatory for every category without checking applicability.</p>
-      </article>
-      <article class="card reveal">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3>Trust Labels</h3>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">
-          <span class="pill pill-mute">Registered</span>
-          <span class="pill pill-blue">Details Submitted</span>
-          <span class="pill pill-amber">Verification Pending</span>
-          <span class="pill pill-green">Verified</span>
-          <span class="pill pill-mute">Verification Expired</span>
-          <span class="pill pill-mute">Suspended</span>
-        </div>
-        <p style="margin-top:16px">Each supplier is labelled with its actual status. A paid registration never automatically produces a Verified badge.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Pricing ===== -->
-<section class="section section-alt" id="pricing">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Pricing</span>
-      <h2>Proposed Launch Pricing.</h2>
-      <p class="section-sub"><strong>Proposed Launch Pricing — Subject to Product Availability and Final Plan Terms.</strong> These are proposed launch prices and monetisation concepts, not final market-tested prices or live subscriptions. Displayed in INR; applicable taxes are extra where relevant.</p>
-    </div>
-
-    <!-- Business Registration -->
-    <div class="section-head-left reveal"><span class="eyebrow">Business Registration</span><h2>Get Started.</h2></div>
-    <div class="grid-3">
-      <article class="price-card reveal">
-        <h3>One-time Registration</h3>
-        <div class="price-tag"><span class="price-val">₹199</span></div>
-        <p class="price-desc">One-time business registration fee. A registration fee, not a software subscription or a guarantee of verification.</p>
-        <p class="price-note">For selected pilot businesses, BellPoint may offer a registration fee waiver.</p>
-      </article>
-      <article class="price-card reveal">
-        <h3>Basic Business Listing</h3>
-        <div class="price-tag"><span class="price-val">Free</span></div>
-        <p class="price-desc">A basic business profile and listing at no cost.</p>
-        <p class="price-note">Advanced verification is priced separately based on verification requirements.</p>
-      </article>
-      <article class="price-card reveal">
-        <h3>Founding Pilot Business</h3>
-        <div class="price-tag"><span class="price-val">Waiver</span></div>
-        <p class="price-desc">Registration fee waiver may be available for selected pilot businesses.</p>
-        <p class="price-note">Available at BellPoint's discretion for eligible early partners.</p>
-      </article>
-    </div>
-
-    <!-- Restaurant plans -->
-    <div class="section-head-left reveal" style="margin-top:72px"><span class="eyebrow">Restaurant Software Plans</span><h2>Monthly Plans.</h2></div>
-    <div class="price-wrap">
-      <article class="price-card reveal">
-        <h3>Starter</h3>
-        <div class="price-tag"><span class="price-val">₹999<small>/month</small></span></div>
-        <p class="price-desc">For getting a business online.</p>
-        <div class="v-group"><ul><li>Basic business dashboard</li><li>Digital menu</li><li>Basic POS and billing capabilities</li><li>Order management</li><li>Basic sales reports</li><li>Business profile</li><li>Basic customer database</li></ul></div>
-        <p class="price-note">Proposed annual: ₹9,990</p>
-      </article>
-      <article class="price-card featured reveal">
-        <h3>Growth</h3>
-        <div class="price-tag"><span class="price-val">₹1,999<small>/month</small></span></div>
-        <p class="price-desc">Everything in Starter, plus inventory and insight.</p>
-        <div class="v-group"><ul><li>Inventory management</li><li>Ingredient tracking</li><li>Recipe costing</li><li>Purchase orders</li><li>Supplier price comparison</li><li>Loyalty and offers</li><li>Advanced sales reports</li><li>Stock alerts</li></ul></div>
-        <p class="price-note">Proposed annual: ₹19,990</p>
-      </article>
-      <article class="price-card reveal">
-        <h3>Professional</h3>
-        <div class="price-tag"><span class="price-val">₹3,999<small>/month</small></span></div>
-        <p class="price-desc">Everything in Growth, plus advanced planned capabilities.</p>
-        <div class="v-group"><ul><li>Advanced KDS workflows</li><li>Multi-terminal management</li><li>Staff roles and permissions</li><li>Advanced analytics</li><li>Multi-outlet capabilities</li><li>Priority support</li></ul></div>
-        <p class="price-note">Proposed annual: ₹39,990</p>
-      </article>
-    </div>
-    <p class="section-sub" style="margin-top:26px;text-align:center">Plan features depend on actual product readiness — not every module is available on launch day. <strong>Enterprise</strong> plans are available by custom quotation for restaurant chains, hotel groups, large kitchens, multi-location operators and institutional food service businesses.</p>
-
-    <!-- Caterer / Event / Hotel / Supplier -->
-    <div class="grid-3" style="margin-top:64px">
-      <article class="price-card reveal">
-        <h3>Caterer Plans</h3>
-        <div class="price-tag"><span class="price-val">₹999<small>–₹1,999/month</small></span></div>
-        <p class="price-desc">Basic ₹999, Growth ₹1,999, Enterprise custom.</p>
-        <div class="v-group"><ul><li>Event records</li><li>Bulk procurement requests</li><li>Menu costing</li><li>Supplier quotations</li><li>Event purchase tracking</li><li>Expense records</li></ul></div>
-      </article>
-      <article class="price-card reveal">
-        <h3>Event Management Plans</h3>
-        <div class="price-tag"><span class="price-val">₹1,999<small>–₹3,999/month</small></span></div>
-        <p class="price-desc">Starter ₹1,999, Professional ₹3,999, Enterprise custom.</p>
-        <div class="v-group"><ul><li>Event records</li><li>Supplier discovery</li><li>Vendor quotations</li><li>Procurement coordination</li><li>Budget records</li><li>Event-specific ordering</li></ul></div>
-      </article>
-      <article class="price-card reveal">
-        <h3>Hotel Plans</h3>
-        <div class="price-tag"><span class="price-val">₹2,999<small>–₹4,999/month</small></span></div>
-        <p class="price-desc">Small hotel ₹2,999, Growth ₹4,999, large hotel or chain custom.</p>
-        <div class="v-group"><ul><li>Hospitality procurement</li><li>Supplier discovery</li><li>Linen and amenities sourcing</li><li>Housekeeping supplies</li><li>Equipment and maintenance network</li></ul></div>
-        <p class="price-note">Proposed plans for eligible software and procurement workflows — not a complete hotel PMS.</p>
-      </article>
-    </div>
-    <div class="grid-3" style="margin-top:22px">
-      <article class="price-card reveal">
-        <h3>Supplier Plans</h3>
-        <div class="price-tag"><span class="price-val">Free</span></div>
-        <p class="price-desc">Basic supplier listing is free. Premium supplier tools ₹499–₹1,499/month; large manufacturers and distributors by custom quotation.</p>
-        <div class="v-group"><ul><li>Enhanced business profile</li><li>Product catalogue management</li><li>Buyer enquiries</li><li>Quotation management</li><li>Business analytics</li><li>Supplier performance dashboard</li></ul></div>
-        <p class="price-note">BellPoint does not charge a subscription for features that have not been developed.</p>
-      </article>
-      <article class="price-card reveal">
-        <h3>Marketplace Commission</h3>
-        <div class="price-tag"><span class="price-val">2–12%</span></div>
-        <p class="price-desc">Proposed target commission ranges by category, subject to negotiation and unit economics.</p>
-        <div class="v-group"><ul><li>Dry groceries, rice, atta, dal: 3–5%</li><li>Cooking oil, spices, packaged food: 3–6%</li><li>Fresh fruits and vegetables: 2–4%</li><li>Meat, dairy, frozen: 2–5%</li><li>Packaging and disposables: 5–8%</li><li>Kitchen equipment: 5–8%</li><li>Hotel linen and towels: 8–12%</li><li>Cleaning and housekeeping supplies: 5–8%</li><li>Equipment repair services: 8–12%</li><li>Staffing services: 5–10% or fixed fee</li></ul></div>
-      </article>
-      <article class="price-card reveal">
-        <h3>Custom Water Bottle Model</h3>
-        <div class="price-tag"><span class="price-val">10–18%</span></div>
-        <p class="price-desc">Proposed target gross margin range, depending on volume, manufacturer pricing, branding and logistics.</p>
-        <div class="v-group"><ul><li>Not presented as guaranteed profit</li><li>No fixed bottle prices shown</li><li>"Request a Quote" CTA instead</li></ul></div>
-        <p class="price-note">Commission applies only where the applicable transaction model and agreement permit it. Product returns, GST, delivery and payment costs are accounted for separately.</p>
-      </article>
-    </div>
-    <p class="section-sub" style="margin-top:30px;text-align:center">Commission applies only where the applicable transaction model and agreement permit it. BellPoint does not automatically charge both buyer and seller high fees, and does not charge event commission on a complete event contract unless BellPoint actually generated or facilitated the transaction.</p>
-  </div>
-</section>
-
-<!-- ===== Revenue Model ===== -->
-<section class="section" id="revenue">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Business Model</span>
-      <h2>How the BellPoint Ecosystem <span class="em">Creates Value.</span></h2>
-      <p class="section-sub">These are potential revenue models and not guaranteed income. Not every revenue stream launches simultaneously.</p>
-    </div>
-    <div class="grid-3">
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Registration and Subscriptions</h3><p>One-time business registration, monthly and annual software subscriptions, and supplier premium subscriptions.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></div><h3>Marketplace and Commission</h3><p>Marketplace transaction commissions and procurement service fees where applicable.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg></div><h3>Sourcing and Services</h3><p>Custom-branded water bottle margins, equipment sourcing commissions, hotel supplies margins and maintenance or service partner commissions.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg></div><h3>Events and Connections</h3><p>Event and catering lead or booking fees, plus future integrations and enterprise services.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></div><h3>One Ecosystem</h3><p>Value is created when the pieces connect — operations, procurement, engagement and services working together.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg></div><h3>Not Guaranteed</h3><p>These are potential revenue models, not guaranteed income, and not every stream launches at the same time.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== How BellPoint Works ===== -->
-<section class="section section-alt" id="how">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">How BellPoint Works</span>
-      <h2>Four Connected Workflows.</h2>
-      <p class="section-sub">How the ecosystem connects each side of hospitality — from a business operating to a hotel sourcing, from a customer ordering to a caterer procuring.</p>
-    </div>
-    <div class="how-flow">
-      <div class="how-row reveal">
-        <div class="how-label">Business</div>
-        <div class="how-steps"><span class="how-step">Business</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">BellPoint Business Platform</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Suppliers &amp; Service Providers</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Fulfilment</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Business Operations</span></div>
-      </div>
-      <div class="how-row reveal">
-        <div class="how-label">Customer</div>
-        <div class="how-steps"><span class="how-step">Customer</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">BellPoint Customer Experience</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Participating Business</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Order / Experience</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Rewards &amp; Engagement</span></div>
-      </div>
-      <div class="how-row reveal">
-        <div class="how-label">Caterer / Event</div>
-        <div class="how-steps"><span class="how-step">Caterer / Event Planner</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Event Requirements</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Supplier Quotations</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Bulk Procurement</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Event Fulfilment</span></div>
-      </div>
-      <div class="how-row reveal">
-        <div class="how-label">Hotel</div>
-        <div class="how-steps"><span class="how-step">Hotel</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Linen / Amenities / Equipment Requirements</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Verified Suppliers</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Quotations</span><span class="how-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span><span class="how-step">Purchase &amp; Delivery</span></div>
+      <div class="grid-4">
+        <div class="card reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1.7-5h12.6L20 9"/><path d="M4 9a3 3 0 0 0 5.3 2A3 3 0 0 0 14.7 11 3 3 0 0 0 20 9"/><path d="M5.5 13v7h13v-7"/><path d="M10 20v-4h4v4"/></svg></div><h3>Businesses</h3><p>Restaurants, hotels, caterers and events — with the software and supply chain to run everyday operations.</p><a class="link" href="ecosystem.html#business">Learn more →</a></div>
+        <div class="card reveal d1"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M14 20a5 5 0 0 1 7.4-4.4"/></svg></div><h3>Customers</h3><p>Discovery, ordering, loyalty and rewards across every participating hospitality business.</p><a class="link" href="ecosystem.html#customer">Learn more →</a></div>
+        <div class="card reveal d2"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Suppliers</h3><p>Food, packaging, equipment, linen and amenities — connected directly to the businesses that need them.</p><a class="link" href="ecosystem.html#supplier">Learn more →</a></div>
+        <div class="card reveal d3"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.3a4.5 4.5 0 0 0-5.9 5.7L4 16.6a2 2 0 1 0 2.8 2.8l4.6-4.6a4.5 4.5 0 0 0 5.7-5.9l-2.8 2.8-2.1-2.1 2.3-3.3z"/></svg></div><h3>Service Providers</h3><p>Maintenance, staffing, cleaning and specialised services on demand.</p><a class="link" href="ecosystem.html#services">Learn more →</a></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== Roadmap ===== -->
-<section class="section" id="roadmap">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Roadmap</span>
-      <h2>The Path to a Connected Ecosystem.</h2>
-      <p class="section-sub">The roadmap is directional and depends on validation, partnerships and development. No exact dates are promised.</p>
+  <!-- 3. INDUSTRIES WE CONNECT -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">Industries We Connect</p>
+        <h2 class="h2 reveal d1">Built for every part of hospitality</h2>
+        <p class="lead reveal d2">Six verticals, one connected ecosystem. Explore the solution built for yours.</p>
+      </div>
+      <div class="grid-3">
+        <a href="restaurant.html" class="card img-card reveal"><div class="card-img"><img src="assets/restaurant.webp" alt="Premium modern restaurant interior" loading="lazy"></div><h3>Restaurants &amp; Cafés</h3><p>POS, ordering, inventory and procurement.</p><span class="link">Explore →</span></a>
+        <a href="hotels.html" class="card img-card reveal d1"><div class="card-img"><img src="assets/hotel.webp" alt="Luxury hotel bedroom interior" loading="lazy"></div><h3>Hotels &amp; Hospitality</h3><p>Procurement, linen, amenities and housekeeping.</p><span class="link">Explore →</span></a>
+        <a href="catering.html" class="card img-card reveal d2"><div class="card-img"><img src="assets/catering.webp" alt="Professional catering kitchen" loading="lazy"></div><h3>Catering Businesses</h3><p>Bulk procurement, menu costing, event logistics.</p><span class="link">Explore →</span></a>
+        <a href="events.html" class="card img-card reveal"><div class="card-img"><img src="assets/wedding.webp" alt="Elegant wedding banquet setup" loading="lazy"></div><h3>Events &amp; Weddings</h3><p>Vendors, bulk buying, custom water and coordination.</p><span class="link">Explore →</span></a>
+        <a href="cloud-kitchens.html" class="card img-card reveal d1"><div class="card-img"><img src="assets/cloud-kitchen.webp" alt="Modern cloud kitchen operations" loading="lazy"></div><h3>Cloud Kitchens</h3><p>Multi-brand kitchen operations and supply.</p><span class="link">Explore →</span></a>
+        <a href="institutional-food.html" class="card img-card reveal d2"><div class="card-img"><img src="assets/corporate.webp" alt="Professional corporate event dining" loading="lazy"></div><h3>Corporate &amp; Institutional</h3><p>Contract catering and institutional food services.</p><span class="link">Explore →</span></a>
+      </div>
+      <p class="center reveal" style="margin-top:34px"><a href="solutions.html" class="btn-outline">View All Solutions</a></p>
     </div>
-    <div class="roadmap" id="roadmapGrid"></div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== Partnership Opportunities ===== -->
-<section class="section section-alt" id="partners">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Partnership Opportunities</span>
-      <h2>Build the Ecosystem <span class="em">With Us.</span></h2>
-      <p class="section-sub">BellPoint invites early adopters, suppliers, technology providers, service providers and strategic partners to shape the ecosystem. No existing partnerships, customers or strategic alliances are claimed unless verified.</p>
+  <!-- 4. CONNECTED MARKETPLACE -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">Connected Marketplace</p>
+        <h2 class="h2 reveal d1">Procurement, connected</h2>
+        <p class="lead reveal d2">Source everything a hospitality business needs — from groceries to custom-branded water — through one supplier network.</p>
+      </div>
+      <div class="grid-3">
+        <a href="marketplace.html#food" class="cat-card reveal"><img src="assets/grocery.webp" alt="Commercial food ingredients and bulk supplies" loading="lazy"><div class="cat-card-body"><h3>Food &amp; Groceries</h3><p>Dry goods, fresh produce, dairy, meat &amp; frozen</p></div></a>
+        <a href="marketplace.html#packaging" class="cat-card reveal d1"><img src="assets/packaging.webp" alt="Premium takeaway packaging" loading="lazy"><div class="cat-card-body"><h3>Packaging &amp; Disposables</h3><p>Containers, cups, foil, takeaway packaging</p></div></a>
+        <a href="marketplace.html#kitchen-equipment" class="cat-card reveal d2"><img src="assets/kitchen-equipment.webp" alt="Professional commercial kitchen equipment" loading="lazy"><div class="cat-card-body"><h3>Kitchen Equipment</h3><p>Cooking, refrigeration, utensils &amp; cookware</p></div></a>
+        <a href="marketplace.html#hotel-linen" class="cat-card reveal"><img src="assets/hotel-linen.webp" alt="Neatly arranged premium bedsheets and towels" loading="lazy"><div class="cat-card-body"><h3>Hotel Linen &amp; Textiles</h3><p>Bedsheets, towels, duvets, tablecloths</p></div></a>
+        <a href="marketplace.html#amenities" class="cat-card reveal d1"><img src="assets/amenities.webp" alt="Premium hotel guest amenity collection" loading="lazy"><div class="cat-card-body"><h3>Amenities &amp; Housekeeping</h3><p>Guest kits, cleaning chemicals, laundry supplies</p></div></a>
+        <a href="marketplace.html#custom-water" class="cat-card reveal d2"><img src="assets/custom-bottle.jpg" alt="Elegant branded packaged water bottle" loading="lazy"><div class="cat-card-body"><h3>Custom-Branded Water</h3><p>Restaurant, hotel, wedding &amp; corporate branded water</p></div></a>
+      </div>
+      <p class="center reveal" style="margin-top:34px"><a href="marketplace.html" class="btn">Explore Marketplace</a></p>
     </div>
-    <div class="grid-3">
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></div><h3>Restaurant and Hotel Partners</h3><p>Early adopters and pilot businesses shaping the platform from day one.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div><h3>Caterers and Event Partners</h3><p>Businesses interested in event procurement and custom water solutions.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></div><h3>Suppliers and Manufacturers</h3><p>Businesses interested in reaching hospitality buyers through a connected network.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.24 7.76 2.83-2.83"/><path d="M22 12h-4"/><path d="m19.07 19.07-2.83-2.83"/><path d="M12 22v-4"/><path d="m7.76 16.24-2.83 2.83"/><path d="M4 12H0"/><path d="m7.76 7.76-2.83-2.83"/></svg></div><h3>Technology Partners</h3><p>POS, payment, logistics and integration providers exploring how BellPoint connects.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg></div><h3>Service Providers</h3><p>Maintenance, laundry, cleaning, equipment and staffing providers across the ecosystem.</p></article>
-      <article class="card reveal"><div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>Strategic Partners</h3><p>Organisations interested in distribution, technology, investment or ecosystem partnerships.</p></article>
-    </div>
-    <p class="section-sub" style="margin-top:30px;text-align:center">Each partnership type has a separate enquiry option in the registration form below.</p>
-  </div>
-</section>
+  </section>
 
-<!-- ===== FAQ ===== -->
-<section class="section" id="faq">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">FAQ</span>
-      <h2>Frequently Asked Questions.</h2>
+  <!-- 5. HOW BELLPOINT CONNECTS EVERYTHING -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">How It Connects</p>
+        <h2 class="h2 reveal d1">How BellPoint connects everything</h2>
+      </div>
+      <div class="flow reveal">
+        <div class="flow-box"><h3>Businesses</h3><p>Restaurants, hotels, caterers, events, kitchens</p></div>
+        <div class="flow-arrow"><span class="lbl">connected via</span><span>↔</span></div>
+        <div class="flow-box"><h3>BellPoint</h3><p>Technology · commerce · supplier network</p></div>
+        <div class="flow-arrow"><span class="lbl">supplies</span><span>↔</span></div>
+        <div class="flow-box"><h3>Suppliers &amp; Services</h3><p>Food, equipment, linen, amenities, maintenance</p></div>
+      </div>
+      <p class="center reveal muted" style="margin-top:40px;max-width:560px;margin-left:auto;margin-right:auto">Customers discover and order from participating businesses — with loyalty and rewards built in.</p>
     </div>
-    <div class="faq" id="faqList">
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What is BellPoint?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">BellPoint is a technology platform being developed as a connected hospitality and commerce ecosystem — connecting businesses, customers, suppliers, manufacturers and service providers through one integrated platform. It is under development, not a fully operational super-platform.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Who can register?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Businesses, suppliers, caterers, event partners, hotels, technology and service partners, and customers can register through their own pathways in the early access section.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is BellPoint only for restaurants?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. BellPoint is being designed for restaurants, cafés, hotels, caterers, event businesses, cloud kitchens, institutional food services, suppliers and service providers across the hospitality ecosystem.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can hotels join?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes. Hotels are a separate major vertical with hospitality procurement, linen and amenities sourcing, housekeeping supplies, equipment and maintenance services. Hotel plans are proposed for eligible software and procurement workflows, not a complete hotel PMS.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can caterers and event companies join?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes. Caterers and event companies have dedicated verticals covering bulk procurement, menu costing, supplier quotations, event workflows and custom water bottles.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can manufacturers and distributors register?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes. Manufacturers, wholesalers, distributors, importers and local suppliers can register and build a product catalogue, manage quotations and receive buyer enquiries.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What does the supplier marketplace do?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">It connects buyers and suppliers for food, packaging, kitchen supplies and hotel supplies — helping businesses discover suppliers, compare quotations and manage purchasing.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can businesses compare supplier quotations?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes — the intended workflow lets a buyer compare specification, price, MOQ and delivery across supplier quotations before choosing a supplier and creating a purchase order.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Does BellPoint sell groceries directly?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. BellPoint connects buyers with suppliers; it does not sell groceries directly and does not claim to always offer the lowest price.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can hotels source linen and amenities?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes. A dedicated hotel linen and textile marketplace plus amenities, housekeeping supplies and equipment sourcing is planned for hotels.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can event organisers order custom-branded water bottles?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Yes — custom-branded packaged drinking water is a planned offering for weddings, corporate events, hotels and catering businesses.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Does BellPoint manufacture bottled water?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. BellPoint does not manufacture water and does not own bottling facilities. The initial model may use existing bottle moulds and licensed third-party manufacturers, and manufacturing, packaging, labelling and distribution must comply with applicable FSSAI and other legal requirements.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is the customer app available?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. The customer app is not available yet and will be announced only when it actually exists.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is the business app available?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. The business app is not available yet. App Store and Google Play badges are shown as "Coming Soon" only.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What is the one-time registration fee?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">The proposed one-time business registration fee is ₹199. It helps discourage casual or spam registrations, and is not a software subscription or a guarantee of verification.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Does registration guarantee verification?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. Verification is a separate process. A paid registration never automatically produces a Verified badge.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Is a monthly subscription compulsory?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">No. A basic business listing is free and a monthly software subscription is a separate, optional plan. Not every plan module is available on launch day.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How does marketplace commission work?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Commission is a proposed target range by category, subject to negotiation and unit economics, and applies only where the applicable transaction model and agreement permit it. It is separate from software subscriptions.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Where is BellPoint initially launching?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">The initial market focus is Bhiwandi, Maharashtra, with long-term ambitions for pan-India and international expansion where commercially and legally feasible.</div></div></div>
-      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How can a business become an early partner?<svg class="faq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button><div class="faq-a"><div class="faq-a-inner">Register your interest through the early access form below and choose the pathway that fits you. BellPoint will respond when onboarding opens.</div></div></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== Early Access Registration ===== -->
-<section class="section section-alt" id="signup">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Early Access Registration</span>
-      <h2>Join the Ecosystem <span class="em">Early.</span></h2>
-      <p class="section-sub">Choose the pathway that fits you. This is an early interest form — the submission backend is being connected and is not yet accepting submissions.</p>
-    </div>
-    <div class="path-tabs reveal" role="tablist" aria-label="Registration pathways">
-      <button class="path-tab active" data-path="business" role="tab">Register as a Business</button>
-      <button class="path-tab" data-path="supplier" role="tab">Register as a Supplier</button>
-      <button class="path-tab" data-path="caterer" role="tab">Join as a Caterer</button>
-      <button class="path-tab" data-path="event" role="tab">Join as an Event Partner</button>
-      <button class="path-tab" data-path="hotel" role="tab">Join as a Hotel</button>
-      <button class="path-tab" data-path="tech" role="tab">Technology / Service Partner</button>
-      <button class="path-tab" data-path="customer" role="tab">Join as a Customer</button>
-    </div>
-    <div class="form-host reveal">
-      <form class="signup-form" id="signupForm" novalidate>
-        <div class="hp-field" aria-hidden="true">
-          <label for="fwebsite">Website</label>
-          <input type="text" id="fwebsite" name="website" tabindex="-1" autocomplete="off">
+  <!-- 6. BUSINESS OPPORTUNITY / PARTNERSHIP — 3 entry points -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">Be Part of It</p>
+        <h2 class="h2 reveal d1">Be part of a connected hospitality ecosystem</h2>
+        <p class="lead reveal d2">Three ways in. Choose the one that fits you.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1.7-5h12.6L20 9"/><path d="M4 9a3 3 0 0 0 5.3 2A3 3 0 0 0 14.7 11 3 3 0 0 0 20 9"/><path d="M5.5 13v7h13v-7"/><path d="M10 20v-4h4v4"/></svg></div><h3>Join as a Business</h3>
+          <p>Run your restaurant, hotel, catering or event business on BellPoint — software, procurement and a connected supplier network, all in one place.</p>
+          <a class="link" href="contact.html#business">Register interest →</a>
         </div>
-        <div class="form-grid">
-          <div class="field">
-            <label for="fname">Full Name</label>
-            <input type="text" id="fname" name="name" required autocomplete="name" placeholder="Your full name">
-          </div>
-          <div class="field">
-            <label for="fbiz">Business Name <span class="opt">(where applicable)</span></label>
-            <input type="text" id="fbiz" name="business" autocomplete="organization" placeholder="Your business name">
-          </div>
-          <div class="field">
-            <label for="fmobile">Mobile Number</label>
-            <input type="tel" id="fmobile" name="mobile" required autocomplete="tel" placeholder="+91 ...">
-          </div>
-          <div class="field">
-            <label for="femail">Email Address</label>
-            <input type="email" id="femail" name="email" required autocomplete="email" placeholder="you@example.com">
-          </div>
-          <div class="field">
-            <label for="fcat">Business Category</label>
-            <select id="fcat" name="category">
-              <option value="" disabled selected>Select your category</option>
-              <option value="restaurant">Restaurant / Café</option>
-              <option value="hotel">Hotel / Hospitality</option>
-              <option value="caterer">Caterer</option>
-              <option value="event">Event / Wedding</option>
-              <option value="cloudkitchen">Cloud Kitchen</option>
-              <option value="institutional">Corporate / Institutional Food</option>
-              <option value="supplier">Supplier / Manufacturer</option>
-              <option value="service">Service Provider</option>
-              <option value="customer">Customer</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="fcity">City</label>
-            <input type="text" id="fcity" name="city" placeholder="Your city">
-          </div>
-          <div class="field">
-            <label for="faddr">Business Address <span class="opt">(where required)</span></label>
-            <input type="text" id="faddr" name="address" placeholder="Business address">
-          </div>
-          <div class="field">
-            <label for="fgst">GSTIN <span class="opt">(if applicable)</span></label>
-            <input type="text" id="fgst" name="gstin" placeholder="GSTIN">
-          </div>
-          <div class="field">
-            <label for="ffssai">FSSAI Details <span class="opt">(if applicable)</span></label>
-            <input type="text" id="ffssai" name="fssai" placeholder="FSSAI licence / registration">
-          </div>
-          <div class="field">
-            <label for="fweb">Website <span class="opt">(if available)</span></label>
-            <input type="url" id="fweb" name="website2" placeholder="https://">
-          </div>
-          <div class="field" style="grid-column:1/-1">
-            <label for="fmsg">Message</label>
-            <textarea id="fmsg" name="message" placeholder="Tell us about your business or what you are looking for"></textarea>
-          </div>
+        <div class="card reveal d1">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Join as a Supplier</h3>
+          <p>List your products or services and reach hospitality buyers across the network. Basic listing is free; premium tools unlock more.</p>
+          <a class="link" href="contact.html#supplier">Register interest →</a>
         </div>
-        <label class="consent" style="margin-top:18px">
-          <input type="checkbox" id="fconsent" required>
-          <span>I agree to be contacted about BellPoint updates and understand my details are used only for this purpose.</span>
-        </label>
-        <button type="submit" class="btn btn-primary btn-block" id="signupBtn" style="margin-top:16px">Register Interest</button>
-        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
-      </form>
-      <p class="signup-note">This form does not submit anywhere yet — no backend is connected, and BellPoint will never show a fake success message. When submission is enabled, a real backend with server-side validation, spam protection, rate limiting and recorded consent will be used. For now, please email <a href="mailto:contact@bellpoint.in" style="color:inherit;text-decoration:underline">contact@bellpoint.in</a>. No sensitive documents should be submitted through this form.</p>
+        <div class="card reveal d2">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M8 7.5l2.6 7.6M16 7.5l-2.6 7.6M8.4 6h7.2"/></svg></div><h3>Become a Strategic Partner</h3>
+          <p>Shape the ecosystem with us — technology, distribution, services and regional expansion, together.</p>
+          <a class="link" href="contact.html#partner">Start a conversation →</a>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== Contact ===== -->
-<section class="section" id="contact">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Contact</span>
-      <h2>Let's Build Something Connected.</h2>
-      <p class="section-sub">For general enquiries, business partnerships, supplier partnerships, early business onboarding and technology collaboration.</p>
-    </div>
-    <div class="contact-row reveal">
-      <div class="contact-item">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
-        <h3>Email</h3>
-        <p><a href="mailto:contact@bellpoint.in">contact@bellpoint.in</a></p>
-      </div>
-      <div class="contact-item">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>Market</h3>
-        <p>India — initial focus Bhiwandi, Maharashtra. Long-term pan-India and international ambitions.</p>
-      </div>
-      <div class="contact-item">
-        <div class="card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></svg></div>
-        <h3>Status</h3>
-        <p>In development — Coming Soon. No services are live yet.</p>
+  <!-- 7. FINAL CTA -->
+  <section class="cta-band">
+    <div class="wrap">
+      <h2 class="h2 reveal">Let’s Build a More Connected Hospitality Industry.</h2>
+      <p class="lead reveal d1">Whether you run a business, supply one, or want to build the ecosystem with us — BellPoint is open.</p>
+      <div class="btn-row center reveal d2">
+        <a href="contact.html" class="btn btn-lg">Become a Partner</a>
+        <a href="contact.html" class="btn-outline btn-lg">Contact BellPoint</a>
       </div>
     </div>
-  </div>
-</section>
-
+  </section>
 </main>
 
-<!-- ===== Footer ===== -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <a href="#top" class="footer-brand"><img src="assets/bellpoint-mark.svg" alt="BellPoint" width="28" height="28"><span>Bell<span class="bp">Point</span></span></a>
-        <p class="footer-desc">One connected ecosystem for hospitality businesses, customers, suppliers and service providers.</p>
-        <div class="footer-social" aria-label="BellPoint on social media — coming soon">
-          <span class="social-ic" title="X (Twitter) — coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.6 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.7H5.3L17.8 20z"/></svg></span>
-          <span class="social-ic" title="LinkedIn — coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9z"/></svg></span>
-          <span class="social-ic" title="Instagram — coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.9.07s-3.63 0-4.9-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.2 15.63 2.2 15.25 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52 0-4.77.07-1.08.05-1.66.23-2.05.38-.51.2-.88.44-1.26.82-.38.38-.62.75-.82 1.26-.15.39-.33.97-.38 2.05C2.65 8.48 2.65 8.85 2.65 12s0 3.52.07 4.77c.05 1.08.23 1.66.38 2.05.2.51.44.88.82 1.26.38.38.75.62 1.26.82.39.15.97.33 2.05.38 1.25.07 1.62.07 4.77.07s3.52 0 4.77-.07c1.08-.05 1.66-.23 2.05-.38.51-.2.88-.44 1.26-.82.38-.38.62-.75.82-1.26.15-.39.33-.97.38-2.05.07-1.25.07-1.62.07-4.77s0-3.52-.07-4.77c-.05-1.08-.23-1.66-.38-2.05-.2-.51-.44-.88-.82-1.26a3.4 3.4 0 0 0-1.26-.82c-.39-.15-.97-.33-2.05-.38C15.52 4 15.15 4 12 4zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm5.14-3.15a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg></span>
-          <span class="social-ic" title="Facebook — coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></span>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#about">About BellPoint</a>
-        <a href="#ecosystem">Ecosystem</a>
-        <a href="#solutions">Business Solutions</a>
-        <a href="#industries">Industries</a>
-        <a href="#roadmap">Roadmap</a>
-      </div>
-      <div class="footer-col">
-        <h4>For Businesses</h4>
-        <a href="#industries">Restaurant Solutions</a>
-        <a href="#industries">Hotel Solutions</a>
-        <a href="#industries">Catering Solutions</a>
-        <a href="#industries">Event Solutions</a>
-        <a href="#marketplace">Procurement Marketplace</a>
-        <a href="#suppliers">Supplier Network</a>
-      </div>
-      <div class="footer-col">
-        <h4>Platform</h4>
-        <a href="#pricing">Pricing</a>
-        <a href="#revenue">Business Model</a>
-        <a href="#how">How It Works</a>
-        <a href="#partners">Partnerships</a>
-        <a href="#signup">Early Access</a>
-      </div>
-      <div class="footer-col">
-        <h4>Legal</h4>
-        <a href="#contact">Contact</a>
-        <span class="foot-soon" title="Coming soon">Privacy Policy</span>
-        <span class="foot-soon" title="Coming soon">Terms and Conditions</span>
-        <span class="foot-soon" title="Coming soon">Cookie Policy</span>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 BellPoint. All rights reserved.</span>
-      <span>Building the future of connected commerce.</span>
-    </div>
-  </div>
-</footer>
-
+<footer id="siteFooter" class="footer"></footer>
+<button id="backTop" class="back-top" aria-label="Back to top">↑</button>
 <script src="static/app.js"></script>
 </body>
 </html>

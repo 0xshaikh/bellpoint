@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Partnerships — BellPoint</title>
+<meta name="description" content="Register your interest with BellPoint — restaurants, hotels, caterers, event companies, suppliers, service providers, technology partners and strategic partners.">
+<link rel="canonical" href="https://0xshaikh.github.io/bellpoint/contact.html">
+<meta property="og:title" content="Contact &amp; Partnerships — BellPoint">
+<meta property="og:description" content="Tell us who you are and register your interest.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://0xshaikh.github.io/bellpoint/contact.html">
+<meta property="og:image" content="https://0xshaikh.github.io/bellpoint/assets/bellpoint-og.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/bellpoint-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,700;1,300;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header id="siteNav" class="nav"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></p>
+      <p class="eyebrow">Contact &amp; Partnerships</p>
+      <h1 class="h1">Tell us who you are.</h1>
+      <p class="lead">Choose the pathway that fits — each one leads to a short interest-registration form. No payment is collected on this page.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="grid-3">
+        <a class="card pathway reveal" href="#register" data-path="Restaurant / Café" id="business"><h3>Restaurant / Café</h3><p class="body">Own or run a restaurant or café. Software, supply and direct ordering.</p></a>
+        <a class="card pathway reveal d1" href="#register" data-path="Hotel"><h3>Hotel</h3><p class="body">Hospitality procurement, linen, amenities and housekeeping.</p></a>
+        <a class="card pathway reveal d2" href="#register" data-path="Caterer"><h3>Caterer</h3><p class="body">Bulk procurement, event-wise costing and expense control.</p></a>
+        <a class="card pathway reveal" href="#register" data-path="Event Management Company"><h3>Event Management Company</h3><p class="body">Vendors, catering partners and budgets for events and weddings.</p></a>
+        <a class="card pathway reveal d1" href="#register" data-path="Supplier / Manufacturer" id="supplier"><h3>Supplier / Manufacturer</h3><p class="body">List your products and reach hospitality buyers on the network.</p></a>
+        <a class="card pathway reveal d2" href="#register" data-path="Service Provider"><h3>Service Provider</h3><p class="body">Equipment repair, maintenance, staffing and other hospitality services.</p></a>
+        <a class="card pathway reveal" href="#register" data-path="Technology Partner"><h3>Technology Partner</h3><p class="body">Build with the BellPoint ecosystem and its connected tools.</p></a>
+        <a class="card pathway reveal d1" href="#register" data-path="Strategic Partner" id="partner"><h3>Strategic Partner</h3><p class="body">Partner on the broader vision of a connected hospitality ecosystem.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="register">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow center reveal">Register your interest</p>
+        <h2 class="h2 reveal d1">Short, relevant form</h2>
+      </div>
+      <form class="signup-form reveal d2" data-bp-form novalidate>
+        <div class="form-grid">
+          <label><span>Pathway</span>
+            <select id="pathway" name="pathway">
+              <option value="Restaurant / Café">Restaurant / Café</option>
+              <option value="Hotel">Hotel</option>
+              <option value="Caterer">Caterer</option>
+              <option value="Event Management Company">Event Management Company</option>
+              <option value="Supplier / Manufacturer">Supplier / Manufacturer</option>
+              <option value="Service Provider">Service Provider</option>
+              <option value="Technology Partner">Technology Partner</option>
+              <option value="Strategic Partner">Strategic Partner</option>
+            </select>
+          </label>
+          <label><span>Your name</span><input type="text" name="name" required placeholder="Full name"></label>
+          <label><span>Business name</span><input type="text" name="business" required placeholder="Business / brand name"></label>
+          <label><span>City</span><input type="text" name="city" placeholder="City"></label>
+          <label><span>Contact number</span><input type="tel" name="contact" placeholder="WhatsApp / mobile"></label>
+        </div>
+        <label class="form-wide"><span>What would you like to explore?</span><textarea name="message" rows="3" placeholder="Tell us briefly what you need — categories, scale, locations."></textarea></label>
+        <button type="submit" class="btn btn-lg" style="width:100%">Register Interest</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="muted" style="font-size:13px;margin-top:14px">No payment is collected here. A one-time registration fee of ₹199 — where applicable — is collected separately at the time of business registration, and payment never guarantees verification. No phone number or office address is published yet; we will reach out using the contact details you provide.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2 class="h2 reveal">Prefer to explore first?</h2>
+      <p class="lead reveal d1">See the ecosystem and what we're building.</p>
+      <div class="btn-row center reveal d2">
+        <a href="ecosystem.html" class="btn btn-lg">Explore the Ecosystem</a>
+        <a href="pricing.html" class="btn-outline btn-lg">See Pricing</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="siteFooter" class="footer"></footer>
+<button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+<script src="static/app.js"></script>
+<script>
+(function () {
+  var sel = document.getElementById('pathway');
+  function setPath(v) {
+    if (sel && v) {
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === v) { sel.selectedIndex = i; break; }
+      }
+    }
+  }
+  document.querySelectorAll('.pathway').forEach(function (card) {
+    card.addEventListener('click', function () {
+      setPath(card.getAttribute('data-path'));
+    });
+  });
+  // preselect on direct #business / #supplier / #partner landing
+  var map = { 'business': 'Restaurant / Café', 'supplier': 'Supplier / Manufacturer', 'partner': 'Strategic Partner' };
+  var key = (location.hash || '').replace('#', '');
+  if (map[key]) setPath(map[key]);
+})();
+</script>
+</body>
+</html>

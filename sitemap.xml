@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://0xshaikh.github.io/bellpoint/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/ecosystem.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/solutions.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/marketplace.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/pricing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/restaurant.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/hotels.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/catering.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/events.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/cloud-kitchens.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://0xshaikh.github.io/bellpoint/institutional-food.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

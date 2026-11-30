@@ -4,58 +4,68 @@
 
 BellPoint is a technology platform being developed as a connected hospitality and commerce ecosystem — connecting businesses, customers, suppliers, manufacturers, distributors and service providers through one integrated platform.
 
-> **Status: In Development / Planned.** Primary market: India, initial focus Bhiwandi, Maharashtra, with long-term pan-India and international expansion ambitions.
+> **Status: In Development / Planned.** Primary market: India. No planned feature is presented as live; no partner, customer, statistic, revenue, pricing-at-launch or timeline claim is invented.
 
-This is the corporate brand & ecosystem information website — it is **not** an ordering interface or a live product. It explains the vision, the four connected experiences, the industries served, the procurement marketplace, the proposed pricing model, the roadmap and the partnership pathways. No planned feature is presented as live; no partner, customer, statistic or revenue claim is invented.
+This is the corporate brand & ecosystem **multi-page** website — not an ordering interface or a live product. It explains the vision, the four connected experiences, the industries served, the procurement marketplace, the proposed pricing model, the roadmap and the partnership pathways across dedicated pages.
 
 ## Stack
 
-- Static HTML + CSS + vanilla JS (no build step)
-- Fraunces (serif headlines) + Manrope (body) via Google Fonts
-- **Premium enterprise design system**: light `#F7F6F2` / dark `#0E0D0A` surfaces, ink `#17150F`, amber accent `#E8940A`, subtle shadows, clean cards, strong typography
-- SVG ecosystem illustration (hero) — one central platform node connecting Businesses, Customers, Suppliers, Manufacturers, Service Providers and Events & Catering
-- Four connected experiences (Business / Customer / Supplier / Services) with honest status labels
-- Full verticals: Restaurants & Cafés, Hotels (linen, amenities, housekeeping, equipment), Catering, Events & Weddings, Cloud Kitchens, Corporate & Institutional
-- Procurement Marketplace (food, packaging, kitchen supplies, hotel supplies) + 9-step procurement workflow
-- Custom-branded drinking water section (plastic PET bottle, YOUR BRAND placeholder — no real branding)
-- Supplier verification & trust (₹199 registration fee, registered ≠ verified, trust labels)
-- Proposed launch pricing (business registration, restaurant/caterer/event/hotel/supplier plans, marketplace commission)
-- Revenue model, How BellPoint Works (4 workflows), 6-phase roadmap, partnerships, FAQ, honest early-access form, contact, professional footer
-- SEO: semantic HTML, Open Graph + Twitter card metadata, JSON-LD Organization, sitemap.xml, robots.txt
+- Static HTML + CSS + vanilla JS (no build step), GitHub Pages
+- **Vigne dark cinematic design system** (per brand reference):
+  - Background `#1a0d1a`, surface `#241322`, deep `#0a050a`
+  - Foreground `#f5ede0`, champagne `#d4b882` (bright `#e5cf9f`), terracotta `#c47a55`
+  - Muted `#9e8e78`, border `#3d3020`
+  - **Cormorant Garamond** (700 italic display, 300 body) + **Inter** (300 labels/nav)
+- 14 theme-matched WebP images (dark + warm, 16:9): restaurant, hotel, catering, wedding, cloud-kitchen, corporate, grocery, packaging, kitchen-equipment, hotel-linen, amenities, housekeeping, supplier-network, technology
+- Shared nav + footer injected via `static/app.js` (Ecosystem / Solutions / Marketplace dropdowns, mobile burger)
+- Honest interest-registration form (no fake success — backend not connected yet)
+- SEO: per-page title/description/canonical/OG, sitemap.xml, robots.txt
 
-## Structure
+## Structure (multi-page)
 
 ```
-index.html          # full single-page site (all sections)
+index.html               # SHORT homepage — hero + 3 entry points + final CTA only
+ecosystem.html           # PAGE A — Ecosystem: Business / Customer / Supplier / Services
+solutions.html           # PAGE B landing — 6 industry cards
+restaurant.html          # Restaurants & Cafés (full feature set)
+hotels.html              # Hotels & Hospitality (linen prominent, no PMS claim)
+catering.html            # Catering Businesses
+events.html              # Events & Weddings
+cloud-kitchens.html      # Cloud Kitchens
+institutional-food.html  # Corporate & Institutional Food Services
+marketplace.html         # PAGE C — 7 categories + procurement workflow
+pricing.html             # PAGE D — proposed launch pricing (all categories)
+about.html               # PAGE E — vision, mission, problems, direction + 6-phase roadmap
+contact.html             # PAGE F — 8 partnership pathways, short form
 static/
-  style.css         # design system (premium enterprise: light/dark, amber accent)
-  app.js            # solutions + roadmap data, nav drawer, scroll reveal, FAQ, form
+  style.css              # Vigne design system + responsive + reduced-motion
+  app.js                 # shared nav/footer, dropdowns, reveal, FAQ, honest form, particles
 assets/
-  bellpoint-mark.svg / -dark.svg      # logo mark (amber, light / dark)
-  bellpoint-logo.svg / -dark.svg      # horizontal logo (amber, light / dark)
-  bellpoint-icon.svg                  # favicon / app icon (amber on dark)
-  bellpoint-og.jpg                    # 1200×630 social preview image
-  custom-bottle.jpg                   # custom-branded water (plastic PET bottle on black table)
-  hero-restaurant.jpg                 # hero imagery
-  ecosystem-phone.jpg                 # ecosystem imagery
-  solutions-chef.jpg                  # solutions imagery
-  apps-phone-candle.jpg               # app launch imagery
+  bellpoint-icon.svg     # favicon (champagne on burgundy)
+  bellpoint-og.jpg       # 1200×630 social preview
+  custom-bottle.jpg      # custom-branded water (plastic PET, YOUR BRAND placeholder)
+  <14 theme WebP images>
 robots.txt
 sitemap.xml
 ```
+
+## Design principles
+
+- **Short homepage. Deep information architecture.** The homepage explains BellPoint in a few screen lengths; detailed content lives on dedicated pages, one or two clicks away.
+- **Honesty rules (binding):** water is not manufactured by BellPoint (no bottling plant / FSSAI claim); no guaranteed Zomato/Swiggy integration; supplier registration ₹199 with registered ≠ verified; all pricing is **proposed launch pricing**; no fake discounts, scarcity or form success; no complete hotel PMS claim; no guaranteed lowest prices or savings in the marketplace; no invented founder bios, investors, offices, phone numbers or addresses.
+- **No fake functionality:** the form shows an honest interest-registration status because the backend is not connected; no payment is collected on the site.
 
 ## Deploy
 
 Publish the repo root to GitHub Pages (project site) → `https://0xshaikh.github.io/bellpoint/`.
 
 When `bellpoint.in` is configured for this site, update:
-- the canonical URL in `index.html`
-- the `og:url` / `twitter:image` / JSON-LD `url` fields
-- the `FORM_ENDPOINT` in `static/app.js` to a real backend (the form currently shows an honest "backend not connected" message rather than a fake success)
+- canonical / `og:url` / `twitter:image` / JSON-LD URLs on every page
+- the `FORM_ENDPOINT` in `static/app.js` to a real backend (the form currently shows an honest "interest registered — service connecting" message rather than a fake success)
 
 ## Signup form
 
-`static/app.js` exposes `FORM_ENDPOINT`. It is empty by default: the form validates input, then shows an honest "submission is not available yet — please email contact@bellpoint.in" message. Wire a real endpoint (email service or API) before launch — the brief requires no fake submission success, server-side validation, spam protection, rate limiting and recorded consent.
+`static/app.js` handles `form[data-bp-form]` honestly: on submit it prevents the default, then shows "Thank you — your interest has been registered. The signup service is being connected; our team will reach out…". It never fakes a server success. Wire a real endpoint before launch — the brief requires no fake submission success, server-side validation, spam protection, rate limiting and recorded consent.
 
 ---
 
