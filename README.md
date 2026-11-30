@@ -11,12 +11,11 @@ This is the corporate brand & ecosystem **multi-page** website — not an orderi
 ## Stack
 
 - Static HTML + CSS + vanilla JS (no build step), GitHub Pages
-- **Wolfram gear-store design system** (per brand reference):
-  - Background `#191614` (near-black warm), surface `#241e19`, deep `#12100d`
-  - Foreground `#eee8e0`, amber `#f0951f` (bright `#ffb347`), terracotta `#cf6a4a`
-  - Muted `#9a918a`, border `#332c26`
-  - **Chakra Petch** (700 uppercase display, 600 headings) + **Inter** (300–600 body/labels)
-  - Signature: full-bleed photo hero, amber string-pluck dividers, filterable category wall
+- **Vigne dark cinematic design system** (per brand reference):
+  - Background `#1a0d1a`, surface `#241322`, deep `#0a050a`
+  - Foreground `#f5ede0`, champagne `#d4b882` (bright `#e5cf9f`), terracotta `#c47a55`
+  - Muted `#9e8e78`, border `#3d3020`
+  - **Cormorant Garamond** (700 italic display, 300 body) + **Inter** (300 labels/nav)
 - 14 theme-matched WebP images (dark + warm, 16:9): restaurant, hotel, catering, wedding, cloud-kitchen, corporate, grocery, packaging, kitchen-equipment, hotel-linen, amenities, housekeeping, supplier-network, technology
 - Shared nav + footer injected via `static/app.js` (Ecosystem / Solutions / Marketplace dropdowns, mobile burger)
 - Honest interest-registration form (no fake success — backend not connected yet)
@@ -39,10 +38,10 @@ pricing.html             # PAGE D — proposed launch pricing (all categories)
 about.html               # PAGE E — vision, mission, problems, direction + 6-phase roadmap
 contact.html             # PAGE F — 8 partnership pathways, short form
 static/
-  style.css              # Wolfram design system + responsive + reduced-motion
-  app.js                 # shared nav/footer, dropdowns, reveal, FAQ, honest form, pluck dividers, wall filter
+  style.css              # Vigne design system + responsive + reduced-motion
+  app.js                 # shared nav/footer, dropdowns, reveal, FAQ, honest form, particles
 assets/
-  bellpoint-icon.svg     # favicon (amber on near-black)
+  bellpoint-icon.svg     # favicon (champagne on burgundy)
   bellpoint-og.jpg       # 1200×630 social preview
   custom-bottle.jpg      # custom-branded water (plastic PET, YOUR BRAND placeholder)
   <14 theme WebP images>
