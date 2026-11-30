@@ -141,6 +141,78 @@
   renderNav();
   renderFooter();
 
+  /* ---------- nav border highlight on scroll ---------- */
+  var navEl = el('siteNav');
+  if (navEl) {
+    var onScroll = function () { navEl.classList.toggle('scrolled', window.scrollY > 24); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- mobile sticky CTA (all pages) ---------- */
+  if (!document.querySelector('.mobile-cta')) {
+    var mc = document.createElement('div');
+    mc.className = 'mobile-cta';
+    mc.innerHTML = '<a href="contact.html" class="btn">Become a Partner</a>';
+    document.body.appendChild(mc);
+  }
+
+  /* ---------- string-pluck dividers (Wolfram signature) ---------- */
+  var mains = document.querySelectorAll('main');
+  mains.forEach(function (m) {
+    var blocks = m.querySelectorAll(':scope > .section, :scope > .cta-band');
+    var first = null;
+    blocks.forEach(function (b) {
+      if (!first) { first = b; return; }
+      var p = document.createElement('div');
+      p.className = 'pluck';
+      p.innerHTML = '<span class="pluck-line"></span><span class="pluck-tick"></span>';
+      b.parentNode.insertBefore(p, b);
+    });
+  });
+  var plucks = document.querySelectorAll('.pluck');
+  if (plucks.length) {
+    if (!reduced && 'IntersectionObserver' in window) {
+      var pio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in-view'); pio.unobserve(e.target); }
+        });
+      }, { threshold: 0.4 });
+      plucks.forEach(function (x) { pio.observe(x); });
+    } else {
+      plucks.forEach(function (x) { x.classList.add('in-view'); });
+    }
+  }
+
+  /* ---------- filterable wall (Wolfram Effect 1) ---------- */
+  var wall = document.querySelector('.wall-grid');
+  if (wall) {
+    var chips = document.querySelectorAll('.wall-chip');
+    var items = wall.querySelectorAll('.wall-item');
+    var empty = document.querySelector('.wall-empty');
+    function applyWall(cat) {
+      var any = false;
+      items.forEach(function (it) {
+        var show = (cat === 'All') || (it.getAttribute('data-cat') === cat);
+        it.hidden = !show;
+        if (show) {
+          any = true;
+          it.classList.remove('wall-in');
+          void it.offsetWidth; // reflow to restart animation
+          it.classList.add('wall-in');
+        }
+      });
+      if (empty) empty.hidden = any;
+    }
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (x) { x.classList.remove('on'); });
+        c.classList.add('on');
+        applyWall(c.getAttribute('data-filter'));
+      });
+    });
+  }
+
   /* ============================================================
      Reveal on scroll (IntersectionObserver, once)
      ============================================================ */

@@ -14,30 +14,31 @@
 <link rel="icon" type="image/svg+xml" href="assets/bellpoint-icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,700;1,300;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 <header id="siteNav" class="nav"></header>
 
 <main>
-  <!-- 1. HERO -->
+  <!-- 1. HERO — full-bleed photo, left gradient (Wolfram) -->
   <section class="hero">
-    <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
-    <div class="hero-bg-text" aria-hidden="true">BellPoint</div>
-    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-bg" aria-hidden="true"><img src="assets/hero-restaurant.jpg" alt="" fetchpriority="high"></div>
     <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-content">
-      <div class="hero-chips hero-eyebrow">
-        <span class="chip anim-chip" style="--d:0s"><i class="dot"></i>Technology</span>
-        <span class="chip anim-chip" style="--d:.15s"><i class="dot"></i>Commerce</span>
-        <span class="chip anim-chip" style="--d:.3s"><i class="dot"></i>Hospitality</span>
-      </div>
-      <h1 class="h1 anim-hero" style="--d:.15s">Everything Connected.<br><span class="em">One Ecosystem.</span></h1>
-      <p class="hero-sub anim-hero" style="--d:.35s">Connecting hospitality businesses, customers, suppliers and service providers through one integrated technology and commerce ecosystem.</p>
-      <div class="btn-row center anim-hero" style="--d:.5s">
+      <p class="eyebrow hero-eyebrow anim-hero" style="--d:0s">Technology · Commerce · Hospitality</p>
+      <h1 class="h1 anim-hero" style="--d:.12s">Everything Connected.<br><span class="em">One Ecosystem.</span></h1>
+      <p class="hero-sub anim-hero" style="--d:.28s">Connecting hospitality businesses, customers, suppliers and service providers through one integrated technology and commerce ecosystem.</p>
+      <div class="btn-row anim-hero" style="--d:.42s">
         <a href="ecosystem.html" class="btn btn-lg">Explore the Ecosystem</a>
         <a href="contact.html" class="btn-outline btn-lg">Become a Partner</a>
+      </div>
+      <div class="hero-facts anim-hero" style="--d:.56s">
+        <div class="fact"><b>7</b><span>Supply categories</span></div>
+        <div class="fact"><b>6</b><span>Industry solutions</span></div>
+        <div class="fact"><b>4</b><span>Connected groups</span></div>
+        <div class="fact"><b>India</b><span>First · Planned</span></div>
       </div>
     </div>
   </section>
