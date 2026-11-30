@@ -261,4 +261,21 @@
     rafId = requestAnimationFrame(step);
     setTimeout(resize, 400);
   }
+
+  /* ============================================================
+     Hero background video: pause off-screen, respect reduced motion
+     ============================================================ */
+  var heroVideo = document.querySelector('.hero-video');
+  if (heroVideo) {
+    if (reduced) {
+      heroVideo.pause();
+      heroVideo.removeAttribute('autoplay');
+    } else if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        var vis = en[0].isIntersecting;
+        if (vis) { heroVideo.play().catch(function () {}); }
+        else { heroVideo.pause(); }
+      }, { threshold: 0.05 }).observe(heroVideo);
+    }
+  }
 })();
