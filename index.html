@@ -94,6 +94,8 @@
 
 <!-- ===== Hero ===== -->
 <section class="hero" id="hero">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="container">
     <div class="hero-grid">
       <div class="hero-copy">
@@ -117,7 +119,7 @@
               </linearGradient>
             </defs>
             <!-- edges -->
-            <g stroke="rgba(242,160,54,0.35)" stroke-width="1.4" stroke-dasharray="3 5">
+            <g class="eco-edges" stroke="rgba(242,160,54,0.35)" stroke-width="1.4" stroke-dasharray="3 5">
               <line x1="260" y1="230" x2="260" y2="92"/>
               <line x1="260" y1="230" x2="122" y2="162"/>
               <line x1="260" y1="230" x2="398" y2="162"/>
@@ -126,30 +128,30 @@
               <line x1="260" y1="230" x2="260" y2="384"/>
             </g>
             <!-- core -->
-            <circle cx="260" cy="230" r="54" fill="url(#bpCore)"/>
-            <circle cx="260" cy="230" r="54" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+            <circle class="eco-core" cx="260" cy="230" r="54" fill="url(#bpCore)"/>
+            <circle class="eco-core-ring" cx="260" cy="230" r="54" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
             <text x="260" y="222" text-anchor="middle" fill="#1C1204" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700">Bell</text>
             <text x="260" y="244" text-anchor="middle" fill="#1C1204" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="700">Point</text>
             <!-- nodes: (label, x, y) -->
-            <g font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">
+            <g class="eco-nodes" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">
               <!-- Businesses -->
-              <rect x="196" y="70" width="128" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="216" cy="92" r="3" fill="#F2A036"/><text x="226" y="96" fill="#F4F2EC">Businesses</text>
+              <rect class="eco-node" x="196" y="70" width="128" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="216" cy="92" r="3" fill="#F2A036"/><text x="226" y="96" fill="#F4F2EC">Businesses</text>
               <!-- Customers -->
-              <rect x="46" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="66" cy="162" r="3" fill="#F2A036"/><text x="76" y="166" fill="#F4F2EC">Customers</text>
+              <rect class="eco-node" x="46" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="66" cy="162" r="3" fill="#F2A036"/><text x="76" y="166" fill="#F4F2EC">Customers</text>
               <!-- Suppliers -->
-              <rect x="322" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="342" cy="162" r="3" fill="#F2A036"/><text x="352" y="166" fill="#F4F2EC">Suppliers</text>
+              <rect class="eco-node" x="322" y="140" width="152" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="342" cy="162" r="3" fill="#F2A036"/><text x="352" y="166" fill="#F4F2EC">Suppliers</text>
               <!-- Manufacturers -->
-              <rect x="30" y="296" width="176" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="50" cy="318" r="3" fill="#F2A036"/><text x="60" y="322" fill="#F4F2EC">Manufacturers</text>
+              <rect class="eco-node" x="30" y="296" width="176" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="50" cy="318" r="3" fill="#F2A036"/><text x="60" y="322" fill="#F4F2EC">Manufacturers</text>
               <!-- Service Providers -->
-              <rect x="316" y="296" width="174" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="336" cy="318" r="3" fill="#F2A036"/><text x="346" y="322" fill="#F4F2EC">Service Providers</text>
+              <rect class="eco-node" x="316" y="296" width="174" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="336" cy="318" r="3" fill="#F2A036"/><text x="346" y="322" fill="#F4F2EC">Service Providers</text>
               <!-- Events & Catering -->
-              <rect x="176" y="362" width="168" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
-              <circle cx="196" cy="384" r="3" fill="#F2A036"/><text x="206" y="388" fill="#F4F2EC">Events &amp; Catering</text>
+              <rect class="eco-node" x="176" y="362" width="168" height="44" rx="11" fill="#16140F" stroke="rgba(244,242,236,0.16)"/>
+              <circle class="eco-dot" cx="196" cy="384" r="3" fill="#F2A036"/><text x="206" y="388" fill="#F4F2EC">Events &amp; Catering</text>
             </g>
           </svg>
         </div>
@@ -157,6 +159,14 @@
     </div>
   </div>
 </section>
+
+<!-- ===== Ecosystem marquee ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Restaurants</span><i>·</i><span>Cafés</span><i>·</i><span>Hotels</span><i>·</i><span>Cloud Kitchens</span><i>·</i><span>Banquet Halls</span><i>·</i><span>Caterers</span><i>·</i><span>Event Companies</span><i>·</i><span>Suppliers</span><i>·</i><span>Manufacturers</span><i>·</i><span>Distributors</span><i>·</i><span>Service Providers</span><i>·</i><span>Customers</span><i>·</i>
+    <span>Restaurants</span><i>·</i><span>Cafés</span><i>·</i><span>Hotels</span><i>·</i><span>Cloud Kitchens</span><i>·</i><span>Banquet Halls</span><i>·</i><span>Caterers</span><i>·</i><span>Event Companies</span><i>·</i><span>Suppliers</span><i>·</i><span>Manufacturers</span><i>·</i><span>Distributors</span><i>·</i><span>Service Providers</span><i>·</i><span>Customers</span><i>·</i>
+  </div>
+</div>
 
 <!-- ===== What is BellPoint ===== -->
 <section class="section" id="about">
