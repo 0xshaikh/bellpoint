@@ -278,4 +278,97 @@
       }, { threshold: 0.05 }).observe(heroVideo);
     }
   }
+
+  /* ============================================================
+     Flow connection canvas: Businesses -> BellPoint -> Suppliers
+     (champagne particle streams flowing through the hub)
+     ============================================================ */
+  var flowCanvas = document.getElementById('flowCanvas');
+  if (flowCanvas) {
+    var fctx = flowCanvas.getContext('2d');
+    var fHost = flowCanvas.parentElement;
+    var fBoxes = fHost.querySelectorAll('.flow-box');
+    var fW = 0, fH = 0, fDPR = 1, fAnchors = null, fParts = [];
+    var fRunning = false, fRaf = 0, fTime = 0, fReduced = reduced;
+
+    function fBez(ax, ay, bx, by, t) {
+      var sag = Math.min(24, Math.abs(bx - ax) * 0.05);
+      var c1x = ax + (bx - ax) * 0.35, c1y = ay + sag;
+      var c2x = bx - (bx - ax) * 0.35, c2y = by + sag;
+      var u = 1 - t;
+      return { x: u*u*u*ax + 3*u*u*t*c1x + 3*u*t*t*c2x + t*t*t*bx,
+               y: u*u*u*ay + 3*u*u*t*c1y + 3*u*t*t*c2y + t*t*t*by };
+    }
+
+    function fResize() {
+      var r = fHost.getBoundingClientRect();
+      fDPR = Math.min(window.devicePixelRatio || 1, 2);
+      fW = r.width; fH = r.height;
+      flowCanvas.width = Math.round(fW * fDPR);
+      flowCanvas.height = Math.round(fH * fDPR);
+      fctx.setTransform(fDPR, 0, 0, fDPR, 0, 0);
+      if (fBoxes.length === 3) {
+        var b1 = fBoxes[0].getBoundingClientRect(), b2 = fBoxes[1].getBoundingClientRect(), b3 = fBoxes[2].getBoundingClientRect();
+        fAnchors = [
+          { x: b1.right - r.left, y: (b1.top + b1.bottom) / 2 - r.top },
+          { x: b2.left - r.left,  y: (b2.top + b2.bottom) / 2 - r.top },
+          { x: b2.right - r.left, y: (b2.top + b2.bottom) / 2 - r.top },
+          { x: b3.left - r.left,  y: (b3.top + b3.bottom) / 2 - r.top }
+        ];
+      }
+      if (fParts.length === 0) {
+        for (var i = 0; i < 46; i++) fParts.push({ path: i % 2, t: (i / 46) % 1, rev: false, s: 0.006 + Math.random() * 0.005, r: 1.4 + Math.random() * 1.3, a: 0.5 + Math.random() * 0.5 });
+        for (var j = 0; j < 22; j++) fParts.push({ path: j % 2, t: (j / 22) % 1, rev: true, s: 0.004 + Math.random() * 0.004, r: 1.1 + Math.random() * 1.0, a: 0.25 + Math.random() * 0.3 });
+      }
+    }
+
+    function fDraw() {
+      if (!fAnchors || fW === 0) return;
+      fctx.clearRect(0, 0, fW, fH);
+      /* connection base lines */
+      fctx.lineWidth = 1.2; fctx.strokeStyle = 'rgba(212,184,130,0.16)';
+      fctx.beginPath();
+      var m1 = fBez(fAnchors[0].x, fAnchors[0].y, fAnchors[1].x, fAnchors[1].y, 0.5);
+      fctx.moveTo(fAnchors[0].x, fAnchors[0].y);
+      fctx.quadraticCurveTo(m1.x, m1.y, fAnchors[1].x, fAnchors[1].y);
+      var m2 = fBez(fAnchors[2].x, fAnchors[2].y, fAnchors[3].x, fAnchors[3].y, 0.5);
+      fctx.moveTo(fAnchors[2].x, fAnchors[2].y);
+      fctx.quadraticCurveTo(m2.x, m2.y, fAnchors[3].x, fAnchors[3].y);
+      fctx.stroke();
+      /* hub pulse ring (BellPoint) */
+      var pulse = (fTime % 2.6) / 2.6;
+      var hx = (fAnchors[1].x + fAnchors[2].x) / 2, hy = (fAnchors[1].y + fAnchors[2].y) / 2;
+      fctx.beginPath(); fctx.arc(hx, hy, 16 + pulse * 46, 0, Math.PI * 2);
+      fctx.strokeStyle = 'rgba(212,184,130,' + (0.45 * (1 - pulse)) + ')'; fctx.lineWidth = 1.5; fctx.stroke();
+      /* particles */
+      for (var i = 0; i < fParts.length; i++) {
+        var pt = fParts[i];
+        var a = pt.path === 0 ? fAnchors[0] : fAnchors[2];
+        var b = pt.path === 0 ? fAnchors[1] : fAnchors[3];
+        var pos = fBez(a.x, a.y, b.x, b.y, pt.t);
+        fctx.globalAlpha = pt.a; fctx.shadowBlur = 8; fctx.shadowColor = 'rgba(212,184,130,0.9)';
+        fctx.fillStyle = pt.rev ? 'rgba(197,122,85,0.9)' : 'rgba(229,207,159,0.95)';
+        fctx.beginPath(); fctx.arc(pos.x, pos.y, pt.r, 0, Math.PI * 2); fctx.fill();
+      }
+      fctx.globalAlpha = 1; fctx.shadowBlur = 0;
+      for (var k = 0; k < fParts.length; k++) {
+        var q = fParts[k]; q.t += q.s * (q.rev ? -1 : 1);
+        if (q.t > 1) q.t -= 1; else if (q.t < 0) q.t += 1;
+      }
+    }
+
+    function fStep() { if (!fRunning) return; fTime += 0.016; fDraw(); fRaf = requestAnimationFrame(fStep); }
+
+    fResize();
+    if (fReduced) { fDraw(); }
+    else if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        var vis = en[0].isIntersecting;
+        if (vis && !fRunning) { fRunning = true; fRaf = requestAnimationFrame(fStep); }
+        else if (!vis && fRunning) { fRunning = false; if (fRaf) cancelAnimationFrame(fRaf); }
+      }, { threshold: 0.05 }).observe(flowCanvas);
+    } else { fRunning = true; fRaf = requestAnimationFrame(fStep); }
+    if ('ResizeObserver' in window) { new ResizeObserver(function () { fResize(); if (fReduced) fDraw(); }).observe(fHost); }
+    setTimeout(function () { fResize(); if (fReduced) fDraw(); }, 500);
+  }
 })();
