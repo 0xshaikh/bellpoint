@@ -248,7 +248,8 @@ button { font: inherit; cursor: pointer; }
   background: linear-gradient(to bottom, rgba(26,13,26,0.46) 0%, rgba(26,13,26,0.14) 32%, rgba(26,13,26,0.14) 60%, rgba(26,13,26,0.66) 100%);
 }
 .hero-content { position: relative; z-index: 10; width: 92%; max-width: 860px; text-align: center; padding: 60px 0; }
-.hero .h1, .hero-sub { text-shadow: 0 2px 22px rgba(10,5,10,0.62); }
+.hero-content::before { content: ""; position: absolute; inset: -36px -54px; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 62% 58% at 50% 50%, rgba(10,5,10,0.60) 0%, rgba(10,5,10,0.30) 46%, transparent 74%); filter: blur(14px); }
+.hero .h1, .hero-sub { text-shadow: 0 1px 3px rgba(0,0,0,0.6), 0 3px 28px rgba(10,5,10,0.92); }
 .hero-eyebrow { margin-bottom: 22px; justify-content: center; }
 .hero .h1 { margin-bottom: 20px; }
 .hero .h1 .em {
@@ -258,7 +259,7 @@ button { font: inherit; cursor: pointer; }
   animation: shimmer 6s linear infinite;
 }
 @keyframes shimmer { to { background-position: -200% center; } }
-.hero-sub { max-width: 600px; margin: 0 auto 34px; font-size: 19px; line-height: 1.6; color: var(--muted); }
+.hero-sub { max-width: 600px; margin: 0 auto 34px; font-size: 19px; line-height: 1.6; color: #cdbfa8; }
 .hero-chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 34px; }
 
 /* ecosystem SVG illustration */
