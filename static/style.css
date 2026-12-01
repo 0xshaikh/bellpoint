@@ -352,7 +352,7 @@ button { font: inherit; cursor: pointer; }
 .flow-arrow span { font-family: var(--serif); font-style: italic; }
 .flow-arrow .lbl { font-family: var(--sans); font-weight: 300; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 4px; }
 /* --- Flow connection canvas (Businesses -> BellPoint -> Suppliers) --- */
-.flow { position: relative; max-width: 1080px; grid-template-columns: minmax(0,230px) 1fr minmax(0,230px) 1fr minmax(0,230px); gap: 0; }
+.flow { position: relative; max-width: 1080px; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: 0; }
 .flow-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
 .flow-box { position: relative; z-index: 2; transition: transform .4s ease, border-color .4s ease; }
 .flow-box:hover { transform: translateY(-3px); border-color: rgba(212,184,130,.45); }
@@ -491,7 +491,7 @@ button { font: inherit; cursor: pointer; }
   .eco-row { grid-template-columns: 1fr; gap: 32px; }
   .eco-row.rev .eco-row-visual { order: 0; }
   .flow { grid-template-columns: 1fr; max-width: 460px; }
-  .flow-arrow { transform: rotate(90deg); }
+  .flow-arrow { transform: none; align-self: center; justify-content: center; padding: 10px 0; }
 }
 
 @media (max-width: 767px) {
